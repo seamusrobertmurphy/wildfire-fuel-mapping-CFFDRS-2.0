@@ -1,22 +1,45 @@
 
-#Action: Pipeline for the Cabin Wildfire Fuel Type and Readiness Data PLatform
-library(leaflet)
+#Action: Build local server to host the Cabin Fuel + Fire Weather App wit GeoBC WMS/WFS
+#install.packages("devtools")
+#library(devtools)
+#devtools::install_github("rstudio/shiny")
+#devtools::install_github("r-spatial/sf")
+#devtools::install_github("r-spatial/stars")
+#devtools::install_github("ropensci/crul")
+#devtools::install_github("ropensci/nasapower")
+#.libPaths()
+#install.packages("terra")
+#install.packages("raster")
+#install.packages("rgdal")
+#install.packages("gstat")
+#install.packages("cffdrs")
+#install.packages("elevatr")
+#install.packages("dplyr")
+#install.packages("leaflet")
+#install.packages("forcats")
+#install.packages("units")
+
+library(curl)
 library(tibble)
 library(dplyr)
+library(sf)
 library(raster)
 library(terra)
 library(stars)
 library(rgdal)
-library(sf)
 library(gstat)
-library(PROJ)
 library(cffdrs)
 library(nasapower)
 library(elevatr)
-library(devtools)
+library(leaflet)
+library(forcats)
+library(units)
+library(gstat)
+library(rgeos)
+
+#update.packages() 
 #library(usethis)
 #usethis::edit_r_environ()
-#update.packages() # update installed CRAN packages
 
 # Run static lint intermittently in local script environment
 # lintr::lint("./01_Wildfire-Fuel-Mapping-CFFDRS-2.0_prototype.R")
@@ -2296,7 +2319,6 @@ vri_ok_2020 = vri_ok_2020 %>% dplyr::mutate(fuel_O1 = case_when(
     BCLCS_LV_1=="N" & HRVSTDT<20130000 & HRVSTDT>19960000 & (BEC_ZONE=="PP" | BEC_ZONE=="MS" | BEC_ZONE=="BG" | BEC_ZONE=="IDF") ~ "1" ) 
   )
 
-
 vri_ok_2020 = vri_ok_2020 %>% 
   dplyr::mutate(fueltype = case_when(
     fuel_N=="1" ~ "N",
@@ -2316,7 +2338,12 @@ vri_ok_2020 = vri_ok_2020 %>%
     fuel_O1=="1" ~ "O1a/b" )
     )
 
+
+#vri_ok_2020$fuel_N = forcats::fct_explicit_na(vri_ok_2020$fuel_N, na_level = "1")
+vri_ok_2020$fueltype = forcats::fct_explicit_na(vri_ok_2020$fueltype, na_level = "N")
 summary.factor(vri_ok_2020$fueltype)
+summary.factor(master_sf_interp$fueltype)
+
 
 vri_ok_2020 = vri_ok_2020 %>% 
   dplyr::mutate(fire_centre = case_when(
@@ -2358,6 +2385,7 @@ climate_vars_daily = get_power(community = "ag",
                           dates = c("2021-07-31", "2021-07-31"),
                           temporal_api = "daily") 
 
+# rename to match cffdrs.pkg requirements
 climate_vars_daily = rename(climate_vars_daily, LONG = LON) 
 climate_vars_daily = rename(climate_vars_daily, LAT = LAT) 
 climate_vars_daily = rename(climate_vars_daily, YR = YEAR) 
@@ -2371,9 +2399,8 @@ climate_vars_daily = rename(climate_vars_daily, PREC = PRECTOTCORR)
 fwi_input = climate_vars_daily[c("LONG", "LAT", "YR", "MON", "DAY", "Dj", "TEMP", "RH", "WS", "PREC")] 
 
 fwi_out1<-fwi(fwi_input)
-fwi_out3<-fwi(fwi_input,init=fwi_out1,batch=FALSE)
-fwi_out3 = st_as_sf(fwi_out3, coords = c("LONG", "LAT"), crs = "+proj=longlat") %>%
-  st_transform(fwi_out3, crs=st_crs(master_sf)) 
+fwi_out3<-fwi(fwi_input,init=fwi_out1,batch=FALSE) # for computing multiple weather stations 'batch=TRUE' 
+fwi_out3 = st_as_sf(fwi_out3, coords = c("LONG", "LAT"), crs = "+proj=longlat") #%>%st_transform(fwi_out3, crs=st_crs(master_sf)) 
 
 fwi_ISI = fwi_out3["ISI"]
 fwi_BUI = fwi_out3["BUI"]
@@ -2383,21 +2410,32 @@ fwi_FFMC = fwi_out3["FFMC"]
 fwi_DMC = fwi_out3["DMC"]
 fwi_DC = fwi_out3["DC"]
 
+st_crs(fwi_ISI)
+st_crs(aoi)
+master_sf_interp = st_transform(master_sf, 4326)
+aoi_4326 = st_transform(aoi, 4326)
 
 # Interpolate FWI values
-library(gstat)
 bbox = st_bbox(aoi)
 grd_template <- expand.grid(
   X = seq(from = bbox["xmin"], to = bbox["xmax"], by = 250),
   Y = seq(from = bbox["ymin"], to = bbox["ymax"], by = 250)
   )
+bbox_4326 = st_bbox(aoi_4326)
+grd_template_4326 <- expand.grid(
+  X = seq(from = bbox["xmin"], to = bbox["xmax"], by = 250),
+  Y = seq(from = bbox["ymin"], to = bbox["ymax"], by = 250)
+  )
 
-grd_crs = crs(fwi_ISI)
-crs_raster_format = grd_crs
-grd_template_raster <- grd_template %>% 
-  dplyr::mutate(Z = 0) %>% 
-  raster::rasterFromXYZ( 
-    crs = crs_raster_format)
+grd_template_3005 = st_make_grid(aoi, n=c(5,10))
+plot(st_geometry(grd_template_3005))
+
+grd_template_4326 = st_make_grid(aoi_4326, n=c(2,4))
+plot(st_geometry(grd_template_4326))
+fwi_ISI_4326 = st_interpolate_aw(fwi_ISI[ISI], grd_template_4326, extensive = TRUE, keep_NA = TRUE)
+plot(fwi_ISI)
+plot(fwi_ISI_4326)
+fwi_ISI_4326
 
 fwi_ISI_idw <- gstat::gstat(
   formula= ISI ~ 1, 
@@ -2407,6 +2445,7 @@ fwi_ISI_idw <- gstat::gstat(
 
 fwi_ISI_interp <- interpolate(
   grd_template_raster, fwi_ISI_idw)
+
 fwi_ISI_stars = stars::st_as_stars(fwi_ISI_interp)
 fwi_ISI_sf = sf::st_as_sf(fwi_ISI_stars, 
   as_points=FALSE, merge=FALSE, crs= "+proj=longlat") %>%
@@ -2499,8 +2538,6 @@ master_sf_interp = st_join(master_sf_interp, fwi_DMC_sf, largest=T)
 
 
   # Fire Behaviour Prediction Mapping`
-library(elevatr) 
-library(rgeos)
 
 ELV = get_elev_raster(aoi, z=8)
 terra::writeRaster(ELV, filename = "./Data/ELV.tif", overwrite=TRUE)
