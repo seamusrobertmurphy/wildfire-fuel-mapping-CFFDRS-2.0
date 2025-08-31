@@ -2,6 +2,9 @@
 .Rhistory
 .RData
 .Ruserdata
+.DS_Store
+
+*.tif
 
 Scripts_Working/
 Data/
