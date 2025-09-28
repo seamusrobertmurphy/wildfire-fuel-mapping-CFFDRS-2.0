@@ -3,8 +3,11 @@
 ## CabinGIS 
 ### Proof of Concept:
 
-(SEE LATEST RESULTS HERE: https://github.com/seamusrobertmurphy/Wildfire-Fuel-Mapping-CFFDRS-2.0/blob/main/01_Wildfire-Fuel-Mapping-CFFDRS-2.0_prototype.pdf)
-24/02/2022
+SEE LATEST RESULTS HERE (2025-09): 
+
+-  https://seamusrobertmurphy.quarto.pub/cffdrs/
+-  https://github.com/seamusrobertmurphy/Wildfire-Fuel-Mapping-CFFDRS-2.0/blob/main/01_Wildfire-Fuel-Mapping-CFFDRS-2.0_prototype.pdf)
+
 
 <div id="refs" class="references csl-bib-body hanging-indent">
 
