@@ -1,0 +1,1541 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.7.33">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="author" content="Seamus Murphy">
+<meta name="dcterms.date" content="2022-02-24">
+<meta name="keywords" content="Wildfire Risk, Fuel Typing, Canadian Forest Fire Danger Rating System (V2.0)">
+
+<title>CFFDRS 2.0: Canadian Forest Fire Danger Rating System Updated – CFFDRS 2.0: Canadian Forest Fire Danger Rating System Update</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+  margin-bottom: 0em;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-59898bd1c6b9d2bb783127feaa000c76.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-d1bb8ca7bc292fcf3ad535db5f9acd2a.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<link href="site_libs/htmltools-fill/fill.css" rel="stylesheet">
+<script src="site_libs/htmlwidgets/htmlwidgets.js"></script>
+<script src="site_libs/jquery/jquery-3.6.0.min.js"></script>
+<link href="site_libs/leaflet/leaflet.css" rel="stylesheet">
+<script src="site_libs/leaflet/leaflet.js"></script>
+<link href="site_libs/leafletfix/leafletfix.css" rel="stylesheet">
+<script src="site_libs/proj4/proj4.min.js"></script>
+<script src="site_libs/Proj4Leaflet/proj4leaflet.js"></script>
+<link href="site_libs/rstudio_leaflet/rstudio_leaflet.css" rel="stylesheet">
+<script src="site_libs/leaflet-binding/leaflet.js"></script>
+<script src="site_libs/leaflet-providers/leaflet-providers_2.0.0.js"></script>
+<script src="site_libs/leaflet-providers-plugin/leaflet-providers-plugin.js"></script>
+
+
+<link rel="stylesheet" href="styles/academicons--google-scholar.css">
+<meta property="og:title" content="CFFDRS 2.0: Canadian Forest Fire Danger Rating System Updated – CFFDRS 2.0: Canadian Forest Fire Danger Rating System Update">
+<meta property="og:description" content="This report documents development of wildfire risk mapping and behavior prediction metrics in accordance with the Canadian Forest Fire Danger Rating System (V2.0). Leveraging the new cffdrs package and the release of the updated Fire Danger Rating System framework, the following demonstrates a reproducible and technically aligned workflow to data acquisition, spatial covariate processing, including satellite-derived elevation, gridded climate data, and vegetation inventories, to produce fire behavior outputs. The methodology is designed to support the needs of fire managers, researchers, andwildfire operational teams by providing robust estimates of current day fire environment. This markdown was originally commissioned for preparation of submission to the Innovative Solutions Canada grant funding and was since updated with releases of new input data.">
+<meta property="og:image" content="https://935532dd-03e2-438b-a068-5430dce508f4.netlify.app/data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAA2ZpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDUuMC1jMDYwIDYxLjEzNDc3NywgMjAxMC8wMi8xMi0xNzozMjowMCAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wTU09Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9tbS8iIHhtbG5zOnN0UmVmPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvc1R5cGUvUmVzb3VyY2VSZWYjIiB4bWxuczp4bXA9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC8iIHhtcE1NOk9yaWdpbmFsRG9jdW1lbnRJRD0ieG1wLmRpZDo1N0NEMjA4MDI1MjA2ODExOTk0QzkzNTEzRjZEQTg1NyIgeG1wTU06RG9jdW1lbnRJRD0ieG1wLmRpZDozM0NDOEJGNEZGNTcxMUUxODdBOEVCODg2RjdCQ0QwOSIgeG1wTU06SW5zdGFuY2VJRD0ieG1wLmlpZDozM0NDOEJGM0ZGNTcxMUUxODdBOEVCODg2RjdCQ0QwOSIgeG1wOkNyZWF0b3JUb29sPSJBZG9iZSBQaG90b3Nob3AgQ1M1IE1hY2ludG9zaCI+IDx4bXBNTTpEZXJpdmVkRnJvbSBzdFJlZjppbnN0YW5jZUlEPSJ4bXAuaWlkOkZDN0YxMTc0MDcyMDY4MTE5NUZFRDc5MUM2MUUwNEREIiBzdFJlZjpkb2N1bWVudElEPSJ4bXAuZGlkOjU3Q0QyMDgwMjUyMDY4MTE5OTRDOTM1MTNGNkRBODU3Ii8+IDwvcmRmOkRlc2NyaXB0aW9uPiA8L3JkZjpSREY+IDwveDp4bXBtZXRhPiA8P3hwYWNrZXQgZW5kPSJyIj8+84NovQAAAR1JREFUeNpiZEADy85ZJgCpeCB2QJM6AMQLo4yOL0AWZETSqACk1gOxAQN+cAGIA4EGPQBxmJA0nwdpjjQ8xqArmczw5tMHXAaALDgP1QMxAGqzAAPxQACqh4ER6uf5MBlkm0X4EGayMfMw/Pr7Bd2gRBZogMFBrv01hisv5jLsv9nLAPIOMnjy8RDDyYctyAbFM2EJbRQw+aAWw/LzVgx7b+cwCHKqMhjJFCBLOzAR6+lXX84xnHjYyqAo5IUizkRCwIENQQckGSDGY4TVgAPEaraQr2a4/24bSuoExcJCfAEJihXkWDj3ZAKy9EJGaEo8T0QSxkjSwORsCAuDQCD+QILmD1A9kECEZgxDaEZhICIzGcIyEyOl2RkgwAAhkmC+eAm0TAAAAABJRU5ErkJggg==">
+<meta property="og:site_name" content="CFFDRS 2.0: Canadian Forest Fire Danger Rating System Update">
+<script>
+if (window.location === window.parent.location) {
+    const url = new URL(window.location.href);
+    const pathname = url.pathname;
+    const segments = pathname.split('/');
+    const lastSegment = segments.pop() || segments.pop();
+    if (!pathname.endsWith('/') && pathname === `/${lastSegment}`) {
+        window.stop();
+        console.log(`    Fixing window location to ${url.href}/`);
+        window.location.replace(`${url.href}/`);
+    }
+}
+</script></head>
+
+<body class="nav-sidebar docked nav-fixed quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="./index.html">
+    <span class="navbar-title">WildFire Fuel Typing &amp; Fire Risk Mapping</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Search"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item">
+    <a class="nav-link active" href="./index.html" aria-current="page"> 
+<span class="menu-text">CFFDRS Guide</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools tools-wide">
+    <div class="dropdown">
+      <a href="" title="" id="quarto-navigation-tool-dropdown-0" class="quarto-navigation-tool dropdown-toggle px-1" data-bs-toggle="dropdown" aria-expanded="false" role="link" aria-label=""><i class="bi bi-github"></i></a>
+      <ul class="dropdown-menu" aria-labelledby="quarto-navigation-tool-dropdown-0">
+          <li>
+            <a class="dropdown-item quarto-navbar-tools-item" href="https://github.com/seamusrobertmurphy/wildfire-fuel-mapping-CFFDRS-2.0">
+            Source Code
+            </a>
+          </li>
+          <li>
+            <a class="dropdown-item quarto-navbar-tools-item" href="https://github.com/seamusrobertmurphy/wildfire-fuel-mapping-CFFDRS-2.0/issues">
+            Report a Bug
+            </a>
+          </li>
+          <li>
+            <a class="dropdown-item quarto-navbar-tools-item" href="https://github.com/seamusrobertmurphy/">
+            Repo Collection
+            </a>
+          </li>
+      </ul>
+    </div>
+    <a href="https://linkedin.com/in/seamusrobertmurphy" title="" class="quarto-navigation-tool px-1" aria-label=""><i class="bi bi-linkedin"></i></a>
+    <a href="https://scholar.google.com/citations?hl=en&amp;user=jDGq9I4AAAAJ" title="" class="quarto-navigation-tool px-1" aria-label=""><i class="bi bi-<i class=&quot;academicons--google-scholar&quot;></i>"></i></a>
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./index.html">CFFDRS Guide</a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto">
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text">CFFDRS Guide</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="false">
+ <span class="menu-text">About</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="false" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./about.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Bio</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./teaching/index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Teaching</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active" data-toc-expanded="4">
+    <h2 id="toc-title"><strong>Contents</strong></h2>
+   
+  <ul>
+  <li><a href="#introduction" id="toc-introduction" class="nav-link active" data-scroll-target="#introduction">1. Introduction</a>
+  <ul>
+  <li><a href="#clone-repository" id="toc-clone-repository" class="nav-link" data-scroll-target="#clone-repository">Clone repository</a></li>
+  </ul></li>
+  <li><a href="#method" id="toc-method" class="nav-link" data-scroll-target="#method">2. Method</a>
+  <ul>
+  <li><a href="#import-aoi-data" id="toc-import-aoi-data" class="nav-link" data-scroll-target="#import-aoi-data">Import AOI Data</a></li>
+  <li><a href="#import-dem-data" id="toc-import-dem-data" class="nav-link" data-scroll-target="#import-dem-data">Import DEM Data</a></li>
+  <li><a href="#import-climate-data" id="toc-import-climate-data" class="nav-link" data-scroll-target="#import-climate-data">Import Climate Data</a></li>
+  </ul></li>
+  <li><a href="#results" id="toc-results" class="nav-link" data-scroll-target="#results">3. Results</a>
+  <ul>
+  <li><a href="#derive-fuel-type-maps" id="toc-derive-fuel-type-maps" class="nav-link" data-scroll-target="#derive-fuel-type-maps">Derive Fuel Type Maps</a></li>
+  <li><a href="#derive-fire-weather-maps" id="toc-derive-fire-weather-maps" class="nav-link" data-scroll-target="#derive-fire-weather-maps">Derive Fire Weather Maps</a></li>
+  <li><a href="#derive-fire-prediction-maps" id="toc-derive-fire-prediction-maps" class="nav-link" data-scroll-target="#derive-fire-prediction-maps">Derive Fire Prediction Maps</a></li>
+  <li><a href="#derive-fire-prediction-maps-1" id="toc-derive-fire-prediction-maps-1" class="nav-link" data-scroll-target="#derive-fire-prediction-maps-1">Derive Fire Prediction Maps</a></li>
+  </ul></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">CFFDRS 2.0: Canadian Forest Fire Danger Rating System Updated</h1>
+<p class="subtitle lead">Reproducible pipeline for forest fuel typing and fire risk metrics in British Columbia’s Okanagan Watershed in accordance with updated CFFDRS V2.0</p>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    <div>
+    <div class="quarto-title-meta-heading">Author</div>
+    <div class="quarto-title-meta-contents">
+             <p>Seamus Murphy <a href="mailto:seamusrobertmurphy@gmail.com" class="quarto-title-author-email"><i class="bi bi-envelope"></i></a> <a href="https://orcid.org/0000-0002-1792-0351" class="quarto-title-author-orcid"> <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAA2ZpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDUuMC1jMDYwIDYxLjEzNDc3NywgMjAxMC8wMi8xMi0xNzozMjowMCAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wTU09Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9tbS8iIHhtbG5zOnN0UmVmPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvc1R5cGUvUmVzb3VyY2VSZWYjIiB4bWxuczp4bXA9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC8iIHhtcE1NOk9yaWdpbmFsRG9jdW1lbnRJRD0ieG1wLmRpZDo1N0NEMjA4MDI1MjA2ODExOTk0QzkzNTEzRjZEQTg1NyIgeG1wTU06RG9jdW1lbnRJRD0ieG1wLmRpZDozM0NDOEJGNEZGNTcxMUUxODdBOEVCODg2RjdCQ0QwOSIgeG1wTU06SW5zdGFuY2VJRD0ieG1wLmlpZDozM0NDOEJGM0ZGNTcxMUUxODdBOEVCODg2RjdCQ0QwOSIgeG1wOkNyZWF0b3JUb29sPSJBZG9iZSBQaG90b3Nob3AgQ1M1IE1hY2ludG9zaCI+IDx4bXBNTTpEZXJpdmVkRnJvbSBzdFJlZjppbnN0YW5jZUlEPSJ4bXAuaWlkOkZDN0YxMTc0MDcyMDY4MTE5NUZFRDc5MUM2MUUwNEREIiBzdFJlZjpkb2N1bWVudElEPSJ4bXAuZGlkOjU3Q0QyMDgwMjUyMDY4MTE5OTRDOTM1MTNGNkRBODU3Ii8+IDwvcmRmOkRlc2NyaXB0aW9uPiA8L3JkZjpSREY+IDwveDp4bXBtZXRhPiA8P3hwYWNrZXQgZW5kPSJyIj8+84NovQAAAR1JREFUeNpiZEADy85ZJgCpeCB2QJM6AMQLo4yOL0AWZETSqACk1gOxAQN+cAGIA4EGPQBxmJA0nwdpjjQ8xqArmczw5tMHXAaALDgP1QMxAGqzAAPxQACqh4ER6uf5MBlkm0X4EGayMfMw/Pr7Bd2gRBZogMFBrv01hisv5jLsv9nLAPIOMnjy8RDDyYctyAbFM2EJbRQw+aAWw/LzVgx7b+cwCHKqMhjJFCBLOzAR6+lXX84xnHjYyqAo5IUizkRCwIENQQckGSDGY4TVgAPEaraQr2a4/24bSuoExcJCfAEJihXkWDj3ZAKy9EJGaEo8T0QSxkjSwORsCAuDQCD+QILmD1A9kECEZgxDaEZhICIzGcIyEyOl2RkgwAAhkmC+eAm0TAAAAABJRU5ErkJggg=="></a></p>
+          </div>
+  </div>
+    
+    <div>
+    <div class="quarto-title-meta-heading">Published</div>
+    <div class="quarto-title-meta-contents">
+      <p class="date">February 24, 2022</p>
+    </div>
+  </div>
+  
+    
+  </div>
+  
+<div>
+  <div class="abstract">
+    <div class="block-title">Abstract</div>
+    <p>This report documents development of wildfire risk mapping and behavior prediction metrics in accordance with the Canadian Forest Fire Danger Rating System (V2.0). Leveraging the new <code>cffdrs</code> package and the release of the updated <a href="https://cwfis.cfs.nrcan.gc.ca/background/dsm/fbp">Fire Danger Rating System framework</a>, the following demonstrates a reproducible and technically aligned workflow to data acquisition, spatial covariate processing, including satellite-derived elevation, gridded climate data, and vegetation inventories, to produce fire behavior outputs. The methodology is designed to support the needs of fire managers, researchers, andwildfire operational teams by providing robust estimates of current day fire environment. This markdown was originally commissioned for preparation of submission to the <a href="https://www.ic.gc.ca/eic/site/101.nsf/eng/00157.html">Innovative Solutions Canada</a> grant funding and was since updated with releases of new input data.</p>
+  </div>
+</div>
+
+<div>
+  <div class="keywords">
+    <div class="block-title">Keywords</div>
+    <p>Wildfire Risk, Fuel Typing, Canadian Forest Fire Danger Rating System (V2.0)</p>
+  </div>
+</div>
+
+</header>
+
+
+<section id="introduction" class="level2">
+<h2 class="anchored" data-anchor-id="introduction">1. Introduction</h2>
+<p>The Canadian Forest Fire Danger Rating System (CFFDRS) has served as the scientific foundation for wildland fire management in Canada. The next generation of the CFFDRS (V2.0) includes several enhancements designed to incorporate new data sources and address the increasing complexity of contemporary fire management <span class="citation" data-cites="boucher">(<a href="#ref-boucher" role="doc-biblioref">Boucher et al., n.d.</a>)</span>. This report provides a reproducible pipeline using the <code>cffdrs</code> R package to derive key fire behavior metrics. Our workflow develops raster layers of fuel moisture codes and wildfire weather indices. These inputs are used to inform the stand-adjusted fine-fuel model <span class="citation" data-cites="wotton2007stand">(<a href="#ref-wotton2007stand" role="doc-biblioref">Wotton and Beverly 2007</a>)</span> and classify vegetation into fuel classes based on the BC forest fuel typing framework <span class="citation" data-cites="perrakis2018british perrakis2023improved">(<a href="#ref-perrakis2018british" role="doc-biblioref">D. D. Perrakis, Eade, and Hicks 2018</a>; <a href="#ref-perrakis2023improved" role="doc-biblioref">D. D. Perrakis et al. 2023</a>)</span>. The resulting fuel type rasters are compiled to predict fire behavior, from which we derive Head Fire Index (HFI) and Fire Intensity (FI) maps for the Okanagan Watershed Basin for the 2021 fire season. The full workflow is illustrated in the flowchart below.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="assets/PNG/cffdrs-workflow.png" class="img-fluid figure-img"></p>
+<figcaption>Figure 1: Tentative Workflow</figcaption>
+</figure>
+</div>
+<section id="clone-repository" class="level4">
+<h4 class="anchored" data-anchor-id="clone-repository">Clone repository</h4>
+<p>This guide enables reproducible analysis by cloning the supporting repository using the following bash commands in your terminal:</p>
+<div class="sourceCode" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a>git clone https<span class="sc">:</span><span class="er">//</span>github.com<span class="sc">/</span>seamusrobertmurphy<span class="sc">/</span>wildfire<span class="sc">-</span>fuel<span class="sc">-</span>mapping<span class="sc">-</span>CFFDRS<span class="dv">-2</span>.<span class="fl">0.</span>git</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+</section>
+</section>
+<section id="method" class="level2">
+<h2 class="anchored" data-anchor-id="method">2. Method</h2>
+<section id="import-aoi-data" class="level4">
+<h4 class="anchored" data-anchor-id="import-aoi-data">Import AOI Data</h4>
+<p>Two input options for selecting AOI were explored below: 1) uploading AOI boundary file and 2) choosing point location as centre of 10km LxW bounding box. We downloaded the Okanagan Watershed boundary <a href="https://www2.gov.bc.ca/gov/content/data/geographic-data-services/topographic-data/freshwater">(FWA ID:212)</a> and transformed into spatVector for implementing workflow using <code>terra</code> functions.</p>
+<div class="cell">
+<div class="sourceCode cell-code" id="cb2"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="fu">download.file</span>(</span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a>  <span class="at">url      =</span> <span class="st">"https://data.hydrosheds.org/file/HydroBASINS/customized_with_lakes/hybas_lake_na_lev06_v1c.zip"</span>,</span>
+<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a>  <span class="at">destfile =</span> <span class="st">"./assets/SHP/watersheds_na_l6.zip"</span>,</span>
+<span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a>  <span class="at">mode     =</span> <span class="st">"wb"</span></span>
+<span id="cb2-5"><a href="#cb2-5" aria-hidden="true" tabindex="-1"></a>  )</span>
+<span id="cb2-6"><a href="#cb2-6" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-7"><a href="#cb2-7" aria-hidden="true" tabindex="-1"></a><span class="fu">unzip</span>(</span>
+<span id="cb2-8"><a href="#cb2-8" aria-hidden="true" tabindex="-1"></a>  <span class="at">zipfile =</span> <span class="st">"./assets/SHP/watersheds_na_l6.zip"</span>,</span>
+<span id="cb2-9"><a href="#cb2-9" aria-hidden="true" tabindex="-1"></a>  <span class="at">exdir   =</span> <span class="st">"./assets/SHP/"</span></span>
+<span id="cb2-10"><a href="#cb2-10" aria-hidden="true" tabindex="-1"></a>  )</span>
+<span id="cb2-11"><a href="#cb2-11" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-12"><a href="#cb2-12" aria-hidden="true" tabindex="-1"></a>xy         <span class="ot">=</span> <span class="st">"49.95,-119.43"</span></span>
+<span id="cb2-13"><a href="#cb2-13" aria-hidden="true" tabindex="-1"></a>watersheds <span class="ot">=</span> sf<span class="sc">::</span><span class="fu">st_read</span>(<span class="st">"./assets/SHP/watersheds_na_l6/hybas_lake_na_lev06_v1c.shp"</span>)</span>
+<span id="cb2-14"><a href="#cb2-14" aria-hidden="true" tabindex="-1"></a>aoi_xy     <span class="ot">=</span> sf<span class="sc">::</span><span class="fu">st_read</span>(<span class="st">"./assets/SHP/aoi_xy.shp"</span>)</span>
+<span id="cb2-15"><a href="#cb2-15" aria-hidden="true" tabindex="-1"></a>aoi        <span class="ot">=</span> watersheds <span class="sc">|&gt;</span> sf<span class="sc">::</span><span class="fu">st_intersection</span>(aoi_xy) </span>
+<span id="cb2-16"><a href="#cb2-16" aria-hidden="true" tabindex="-1"></a>sf<span class="sc">::</span><span class="fu">st_write</span>(aoi, <span class="st">"./assets/SHP/aoi_watershed.shp"</span>)</span>
+<span id="cb2-17"><a href="#cb2-17" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-18"><a href="#cb2-18" aria-hidden="true" tabindex="-1"></a>tmap<span class="sc">::</span><span class="fu">tmap_mode</span>(<span class="st">"view"</span>)</span>
+<span id="cb2-19"><a href="#cb2-19" aria-hidden="true" tabindex="-1"></a>tmap<span class="sc">::</span><span class="fu">tm_shape</span>(aoi) <span class="sc">+</span> tmap<span class="sc">::</span><span class="fu">tm_borders</span>(<span class="at">col=</span><span class="st">"purple"</span>, <span class="at">lwd=</span><span class="dv">2</span>) <span class="sc">+</span></span>
+<span id="cb2-20"><a href="#cb2-20" aria-hidden="true" tabindex="-1"></a>  tmap<span class="sc">::</span><span class="fu">tm_scalebar</span>(<span class="at">position=</span><span class="fu">c</span>(<span class="st">"RIGHT"</span>, <span class="st">"BOTTOM"</span>), <span class="at">text.size =</span> .<span class="dv">5</span>) <span class="sc">+</span></span>
+<span id="cb2-21"><a href="#cb2-21" aria-hidden="true" tabindex="-1"></a>  tmap<span class="sc">::</span><span class="fu">tm_title</span>(<span class="st">"AOI Waterhsed"</span>, <span class="at">size=</span>.<span class="dv">8</span>) </span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+</div>
+<div class="cell">
+<div class="cell-output-display">
+<p></p><div class="leaflet html-widget html-fill-item" id="htmlwidget-c12764ffe12a587b0ae0" style="width:100%;height:464px;"></div>
+<script type="application/json" data-for="htmlwidget-c12764ffe12a587b0ae0">{"x":{"options":{"crs":{"crsClass":"L.CRS.EPSG3857","code":null,"proj4def":null,"projectedBounds":null,"options":{}},"attributionControl":true},"calls":[{"method":"createMapPane","args":["tmap401",401]},{"method":"addLayersControl","args":[["Esri.WorldGrayCanvas","OpenStreetMap","Esri.WorldTopoMap"],"aoi",{"collapsed":true,"autoZIndex":true,"position":"topleft"}]},{"method":"addProviderTiles","args":["Esri.WorldGrayCanvas",null,"Esri.WorldGrayCanvas",{"minZoom":0,"maxZoom":18,"maxNativeZoom":17,"tileSize":256,"subdomains":"abc","errorTileUrl":"","tms":false,"noWrap":false,"zoomOffset":0,"zoomReverse":false,"opacity":1,"zIndex":1,"detectRetina":false,"pane":"tilePane"}]},{"method":"addProviderTiles","args":["OpenStreetMap",null,"OpenStreetMap",{"minZoom":0,"maxZoom":18,"maxNativeZoom":17,"tileSize":256,"subdomains":"abc","errorTileUrl":"","tms":false,"noWrap":false,"zoomOffset":0,"zoomReverse":false,"opacity":1,"zIndex":1,"detectRetina":false,"pane":"tilePane"}]},{"method":"addProviderTiles","args":["Esri.WorldTopoMap",null,"Esri.WorldTopoMap",{"minZoom":0,"maxZoom":18,"maxNativeZoom":17,"tileSize":256,"subdomains":"abc","errorTileUrl":"","tms":false,"noWrap":false,"zoomOffset":0,"zoomReverse":false,"opacity":1,"zIndex":1,"detectRetina":false,"pane":"tilePane"}]},{"method":"addPolygons","args":[[[[{"lng":[-119.4438771565755,-119.4477895100911,-119.4574459499783,-119.4583333333333,-119.4579800075955,-119.4538133409288,-119.4545199924045,-119.4579800075955,-119.4586866590711,-119.4621466742621,-119.4628533257378,-119.4663133409288,-119.4670199924045,-119.4704800075955,-119.4711866590712,-119.4746466742621,-119.4753533257378,-119.4788133409288,-119.4791666666666,-119.4813771565755,-119.4852895100911,-119.5174133300781,-119.5227895100911,-119.5299133300781,-119.5352895100911,-119.5605438232422,-119.5644561767578,-119.5824276394314,-119.5842137654622,-119.5925167507595,-119.5975688265593,-119.5906295776367,-119.5792922973633,-119.5755233764648,-119.5716781616211,-119.5779485866053,-119.5801467895508,-119.5809783935547,-119.5864410400391,-119.5915222167969,-119.5958374837547,-119.5985641479492,-119.6039357330791,-119.6035430908203,-119.6,-119.6003533257378,-119.6038133409288,-119.6041666666666,-119.6083333333333,-119.6078755528689,-119.6093368530273,-119.6101634310628,-119.6102676391602,-119.6155166625977,-119.6238250732422,-119.6262671169314,-119.6328048706055,-119.6321182250977,-119.6243438720703,-119.6211090087891,-119.6210238668848,-119.6182690731168,-119.621787516276,-119.6272482977973,-119.631085035536,-119.6551074557834,-119.6615007188585,-119.666056145562,-119.6666666666666,-119.6855438232422,-119.6936228434244,-119.7049133300781,-119.7102895100911,-119.7158157348633,-119.7172339545356,-119.7327660454644,-119.7339006212022,-119.7254577636719,-119.7301862928602,-119.7625,-119.7621466742621,-119.7583472357856,-119.7666527642144,-119.7628533257378,-119.7621466742621,-119.7683788723416,-119.7774244520399,-119.7892422146267,-119.8065911187066,-119.8121419270833,-119.8128533257378,-119.8392130533854,-119.8440911187066,-119.8559088812934,-119.8857577853732,-119.8892422146267,-119.8940911187066,-119.91007554796,-119.91837955051,-119.9225755479601,-119.925,-119.9253533257378,-119.9288133409288,-119.9291666666666,-119.9326721191406,-119.9333333333333,-119.9399244520399,-119.94757554796,-119.9524244520399,-119.9559088812934,-119.9600492689344,-119.9704755995008,-119.9711866590712,-119.9746466742621,-119.9753533257378,-119.9850448608398,-119.9875,-119.9869327121311,-119.9839006212022,-119.9827660454644,-119.9797339545356,-119.9785993787977,-119.9754618326823,-119.9827660454644,-119.9841842651367,-119.9897104899088,-119.9936228434245,-120.0022104899088,-120.0269561767578,-120.0313771565755,-120.0352895100911,-120.05,-120.0541666666666,-120.0535112169054,-120.0497275458442,-120.0298795912001,-120.0291666666666,-120.0283157348633,-120.025,-120.0166666666667,-120.0159986707899,-120.0061731974284,-119.9969397650824,-119.9952156914605,-119.9913767496745,-119.9825966729058,-119.9729934692383,-119.9686731974284,-119.9604934692383,-119.953697543674,-119.9469921535916,-119.9452156914605,-119.9413867526584,-119.9328642103407,-119.9262125651041,-119.9243823581271,-119.9214509752061,-119.9202156914605,-119.916552734375,-119.910339864095,-119.9063268025716,-119.9020065307617,-119.8969921535916,-119.8958333333333,-119.8892422146267,-119.8854166666666,-119.88087955051,-119.8684088812934,-119.8649244520399,-119.8600755479601,-119.8565911187066,-119.84757554796,-119.8399244520399,-119.8333333333333,-119.825,-119.8244327121311,-119.8204374525282,-119.8144561767578,-119.8105438232422,-119.8061228434245,-119.8022104899088,-119.7811228434245,-119.7772104899088,-119.7716842651367,-119.7708333333333,-119.77119140625,-119.7767422146267,-119.7899537828233,-119.7961866590712,-119.795477464464,-119.7899244520399,-119.7875,-119.7770316229926,-119.7729683770074,-119.7633265177409,-119.7618572658962,-119.758976067437,-119.7576905992296,-119.746476067437,-119.7449578179253,-119.7395807902018,-119.7340538872613,-119.7333333333333,-119.7355438232422,-119.7406989203559,-119.74251759847,-119.7458333333333,-119.7465998331705,-119.7509407891167,-119.756085035536,-119.7772482977973,-119.781085035536,-119.7916666666666,-119.7910993787977,-119.7880672878689,-119.786932712131,-119.7952236599392,-119.7964006212022,-119.7922339545356,-119.7916666666666,-119.7642422146267,-119.7607577853732,-119.75,-119.7458333333333,-119.7461866590712,-119.7538133409288,-119.7541666666666,-119.75,-119.7392422146267,-119.7354166666666,-119.7315911187066,-119.7274537828233,-119.7232577853732,-119.71912044949,-119.7149244520399,-119.6899522569444,-119.6836873372396,-119.6829800075955,-119.6795199924045,-119.6791666666666,-119.6824824015299,-119.6833333333333,-119.6809088812934,-119.675353664822,-119.675,-119.6666666666666,-119.6660490247938,-119.6631176418728,-119.6615137736002,-119.646635945638,-119.6450651380751,-119.6383002387153,-119.6368823581271,-119.6452156914605,-119.6458333333333,-119.671066792806,-119.6673472086588,-119.6659235636393,-119.6604027642144,-119.6479305691189,-119.614569430881,-119.6104305691189,-119.5895694308811,-119.5812639024522,-119.5708333333333,-119.5673278808594,-119.5660107082791,-119.5605438232422,-119.5561228434244,-119.5480438232422,-119.5436228434245,-119.5397104899088,-119.5269561767578,-119.5230438232422,-119.5019561767578,-119.4980438232422,-119.4727895100911,-119.4688771565755,-119.4519561767578,-119.4480438232422,-119.44251759847,-119.4407533433702,-119.425,-119.4184088812934,-119.4149244520399,-119.4059088812934,-119.4024244520399,-119.3934088812934,-119.3899244520399,-119.3875,-119.36007554796,-119.35587955051,-119.3392422146267,-119.3357577853732,-119.3041666666666,-119.2965725368923,-119.2951905992296,-119.2923094007704,-119.2916666666666,-119.2925274319119,-119.2963024563259,-119.3020065307617,-119.3129691229926,-119.3186731974284,-119.3284510294596,-119.3297843085395,-119.3256176418728,-119.3243823581271,-119.3172843085395,-119.3160490247938,-119.3047843085395,-119.3035490247938,-119.2922843085395,-119.2910490247938,-119.2881176418728,-119.2868823581271,-119.2838948567708,-119.2868823581271,-119.2881176418728,-119.2961300320095,-119.3,-119.2996466742621,-119.2961866590712,-119.2954800075955,-119.2920199924045,-119.2916666666666,-119.28507554796,-119.2815911187066,-119.2791666666666,-119.2788133409288,-119.2711866590711,-119.2708333333333,-119.2625,-119.2616490681966,-119.2561228434244,-119.2522104899088,-119.2466842651367,-119.2458333333333,-119.2392422146267,-119.2357577853732,-119.2333333333333,-119.2258456759982,-119.217271762424,-119.2157591078016,-119.2089872572157,-119.2076709323459,-119.1992419772678,-119.1922073364258,-119.1873475816515,-119.1827282375759,-119.1840664333767,-119.1894939846462,-119.193839348687,-119.1978273179796,-119.2032591078016,-119.204771762424,-119.2119666205512,-119.2089384290907,-119.2077282375759,-119.2006050957574,-119.1993136935764,-119.193839348687,-119.1833333333333,-119.1833333333333,-119.1798043145074,-119.1785993787977,-119.1714006212022,-119.1702660454644,-119.1589006212022,-119.1577660454644,-119.136932712131,-119.1380672878689,-119.1422339545356,-119.1410993787977,-119.1380672878689,-119.1366126166449,-119.125887383355,-119.1240322536892,-119.1188771565755,-119.1166666666666,-119.1059088812934,-119.1024244520399,-119.08507554796,-119.0815911187066,-119.0708333333333,-119.0666666666666,-119.0625,-119.0625,-119.0625,-119.0625,-119.0603525797526,-119.043814086914,-119.0132663302951,-119.0120025634765,-119.017297024197,-119.0160363091363,-119.0118696424696,-119.0136990017361,-119.018814086914,-119.0228525797526,-119.025,-119.0313771565755,-119.0352895100911,-119.0410288492838,-119.0422339545356,-119.0660993787977,-119.0672339545356,-119.0702660454644,-119.0714006212022,-119.074432712131,-119.0755672878689,-119.0660837809244,-119.0593400743272,-119.0577660454644,-119.0619327121311,-119.0630672878689,-119.0660993787977,-119.0672339545356,-119.0712293836805,-119.0772104899088,-119.0852895100911,-119.0882466634114,-119.0936228434245,-119.1090799967448,-119.1144561767578,-119.1241126166449,-119.1258968777126,-119.1384372287326,-119.1477895100911,-119.1549133300781,-119.1602895100911,-119.1647104899088,-119.1740802341037,-119.1755672878689,-119.1827660454644,-119.1833333333333,-119.1467081705729,-119.1456319173177,-119.149432712131,-119.1507083468967,-119.1576875474718,-119.1714006212022,-119.1702660454644,-119.1660993787977,-119.1679163614909,-119.1727895100911,-119.1783157348632,-119.1791666666666,-119.1642422146267,-119.1607577853732,-119.1517422146267,-119.1433824327257,-119.1184088812934,-119.1149244520399,-119.1017422146267,-119.0975463867187,-119.0934088812934,-119.0857577853732,-119.07257554796,-119.06875,-119.0642130533854,-119.0309088812934,-119.0267130533854,-119.02257554796,-119.0190911187066,-118.99757554796,-118.9940911187066,-118.9833333333333,-118.97257554796,-118.9690911187066,-118.96007554796,-118.9565911187066,-118.9517422146267,-118.9482577853732,-118.9458333333333,-118.9450981987847,-118.934100680881,-118.9174723307291,-118.9156670464409,-118.8811730278862,-118.877160305447,-118.8717597113715,-118.8699069552951,-118.8645063612196,-118.8604936387804,-118.8341820610894,-118.8297841389974,-118.8282402886284,-118.8228396945529,-118.8171359592014,-118.8145063612196,-118.8104936387803,-118.8,-118.8003533257378,-118.8121466742621,-118.8128533257378,-118.8166680230034,-118.8107577853732,-118.8083333333333,-118.807482571072,-118.8005984836154,-118.8,-118.8008507622612,-118.8041666666666,-118.807482571072,-118.8091840955946,-118.8147104899088,-118.8186228434244,-118.8208333333333,-118.8274244520399,-118.8309088812934,-118.8440911187066,-118.8479166666666,-118.8517422146267,-118.8625,-118.8632198757595,-118.8771348741319,-118.8811984592014,-118.8896348741319,-118.8936984592014,-118.9000233968099,-118.9048095703125,-118.9035237630208,-118.8993570963541,-118.9019877115885,-118.9061984592014,-118.9104682074652,-118.9163448757595,-118.9188015407986,-118.922865125868,-118.9354682074652,-118.9413448757595,-118.9479682074653,-118.9520317925347,-118.9620744493272,-118.9701904296875,-118.9715521918402,-118.9791900634765,-118.9826904296875,-118.9833333333333,-118.9854556613498,-118.9937110053168,-118.9979556613498,-119.0062110053168,-119.0187889946831,-119.0353776719835,-119.0396223280165,-119.0490837944878,-119.0506554497613,-119.057677883572,-119.0589887830946,-119.0674343532986,-119.1116333007812,-119.1131554497613,-119.1255835639106,-119.1375,-119.1604934692382,-119.1686731974284,-119.1713024563259,-119.1779541015625,-119.1797843085395,-119.1836007012261,-119.1715869479709,-119.1702156914605,-119.1744384765625,-119.1714509752061,-119.1705446324914,-119.1702156914605,-119.1687417452814,-119.1672843085395,-119.1666666666666,-119.1676344129774,-119.1729166666666,-119.1784200032552,-119.1796960626537,-119.1798221246228,-119.1855438232422,-119.1909200032552,-119.2147104899088,-119.2186228434245,-119.2282792833116,-119.2300864325629,-119.2394561767578,-119.2480438232422,-119.2519561767578,-119.2583333333333,-119.2625,-119.2630672878689,-119.2672339545356,-119.2660993787977,-119.2630672878689,-119.261932712131,-119.2577660454644,-119.2589006212022,-119.2660993787977,-119.2673278808593,-119.2708333333333,-119.2774244520399,-119.28125,-119.28507554796,-119.2982577853732,-119.3017422146267,-119.3100462171766,-119.3142422146267,-119.3333333333333,-119.3341842651367,-119.3397104899088,-119.3436228434245,-119.3522104899088,-119.3602895100911,-119.3647104899088,-119.3686228434244,-119.3708333333333,-119.3857577853732,-119.3892422146267,-119.4190911187066,-119.42257554796,-119.4333333333333,-119.4342207166883,-119.4438771565755],"lat":[49.66609937879777,49.66306728786896,49.66179148356123,49.65833333333337,49.65174221462676,49.64754621717668,49.6350755479601,49.63159111870663,49.62674221462677,49.6232577853733,49.61424221462677,49.61075778537329,49.60590888129344,49.60242445203996,49.5975755479601,49.59409111870663,49.58090888129343,49.57742445203996,49.57500000000003,49.57556728786896,49.57859937879778,49.57973395453562,49.57556728786896,49.57443271213111,49.57859937879778,49.57973395453562,49.58276604546444,49.58397098117408,49.59093051486548,49.59223395453562,49.58802068853494,49.57530975341797,49.56628799438477,49.55474853515625,49.52903366088867,49.52109394709114,49.518310546875,49.50621795654297,49.50341033935547,49.50607299804688,49.50591871439616,49.50582122802734,49.5040408442874,49.49674258761939,49.49583333333337,49.49340888129343,49.48992445203996,49.48750000000003,49.48750000000003,49.50273501166587,49.50225067138672,49.51303344961106,49.5143928527832,49.53009033203125,49.54222106933594,49.54564864467547,49.55482482910156,49.55983352661133,49.5655517578125,49.56660079956055,49.56671556414049,49.5704288091319,49.57424333360463,49.5755294799805,49.57863718668623,49.57969614664717,49.57451799180776,49.57593688964847,49.58333333333336,49.58276604546444,49.57556728786896,49.57443271213111,49.57859937879778,49.58001759847009,49.58554382324222,49.60195617675785,49.609270562066,49.61874576144751,49.62441575792104,49.62500000000003,49.62742445203996,49.63125067816843,49.63958265516496,49.64340888129343,49.65588107638892,49.66214430067278,49.66285332573788,49.67464667426218,49.67535332573788,49.68087649875221,49.6857577853733,49.71214243570967,49.71285332573788,49.72464667426219,49.72535332573788,49.72881334092885,49.72951999240455,49.74548000759552,49.74618665907121,49.74201999240454,49.7416666666667,49.74409111870663,49.7475755479601,49.75833333333337,49.75923292371965,49.7666666666667,49.76631334092885,49.75868665907122,49.75798000759552,49.75451999240455,49.75381334092885,49.76421152750655,49.76909111870663,49.7725755479601,49.77742445203997,49.78714226616757,49.78750000000003,49.78971048990888,49.79362284342452,49.80221048990889,49.80612284342451,49.81054382324222,49.8145921495226,49.82278951009118,49.82831573486332,49.82973395453563,49.83276604546445,49.83390062120229,49.85776604546444,49.85890062120229,49.86193271213111,49.86250000000003,49.86250000000003,49.87295566134986,49.87837253146705,49.87992621527781,49.89583333333335,49.89914906819665,49.90000000000003,49.90000000000003,49.91585422092017,49.91728430853953,49.92529669867625,49.93132680257165,49.93658209906688,49.93811764187286,49.92978430853953,49.92854902479387,49.9214509752062,49.92021569146054,49.9251139322917,49.93132680257165,49.93656853569882,49.93811764187286,49.93325873480906,49.93966013590498,49.94367319742842,49.94799346923831,49.95300784640845,49.95478430853953,49.95771569146054,49.9589509752062,49.9626139322917,49.96666666666668,49.96701999240454,49.97081875271271,49.96631334092886,49.96701999240454,49.97048000759552,49.97118665907121,49.97464667426219,49.97535332573788,49.98298000759552,49.98333333333337,49.98333333333337,49.98971048990889,49.9948655870226,49.99640062120229,49.99943271213111,50.00056728786896,50.00359937879778,50.00473395453562,50.00776604546444,50.00918426513675,50.01250000000004,50.0149568345812,50.02048000759552,50.02118818495012,50.02745225694448,50.03578813340933,50.04131334092885,50.0416666666667,50.04230940077043,50.04519059922963,50.04665985107425,50.05630171034075,50.06036495632599,50.06880171034075,50.08119828965933,50.09608357747399,50.09227108425568,50.09659949408641,50.10833333333336,50.10890062120227,50.11289605034725,50.11998257107207,50.12083333333335,50.12408786349828,50.12552964952259,50.12136298285592,50.12030368381078,50.11719631618926,50.11666666666669,50.12721048990888,50.1311228434245,50.14461839463978,50.14674614800349,50.17574666341148,50.1811228434245,50.20000000000002,50.20035332573786,50.20381334092884,50.20416666666669,50.20416666666669,50.24825778537328,50.25590888129342,50.26250000000002,50.26250000000002,50.26285332573786,50.26665208604603,50.26285332573786,50.26214667426218,50.26631334092884,50.26701999240453,50.26285332573786,50.26214667426218,50.26838039822051,50.29825778537329,50.30174221462676,50.30416666666669,50.30501742892798,50.30833333333335,50.3086866590712,50.31421407063804,50.33750000000002,50.33750000000002,50.3479936387804,50.35200636121964,50.35761617024742,50.35906846788197,50.36986151801217,50.3717959933811,50.37990349663631,50.38950636121964,50.40833333333335,50.40908237033423,50.4145694308811,50.43638916015627,50.43818054199221,50.44931945800784,50.45068054199221,50.4534861246745,50.45484720865888,50.46181945800784,50.46250000000002,50.46160040961374,50.44679328070749,50.44223395453561,50.44109937879777,50.43390062120228,50.43276604546443,50.42973395453561,50.42859937879776,50.42556728786894,50.4244327121311,50.42140062120228,50.42026604546443,50.41723395453561,50.41609937879777,50.41306728786895,50.41164923773874,50.40477430555558,50.40416666666669,50.40451999240454,50.4079800075955,50.4086866590712,50.41214667426217,50.41285332573787,50.41631334092884,50.41666666666669,50.41631334092884,50.41214667426217,50.41285332573787,50.41631334092884,50.41666666666669,50.41744147406686,50.4354682074653,50.43953179253474,50.45416666666669,50.45717739529082,50.45895080566409,50.45478413899742,50.45354919433596,50.45771586100263,50.45913899739585,50.47546929253475,50.48117302788631,50.4854936387804,50.49367302788631,50.51466030544707,50.52700636121964,50.53132697211374,50.54367302788631,50.5479936387804,50.55200636121964,50.56466030544707,50.56875000000002,50.57283969455298,50.58966030544707,50.59889356825089,50.60000000000002,50.60242445203995,50.60590888129342,50.61909111870662,50.6225755479601,50.63333333333335,50.6336866590712,50.63714667426218,50.63750000000002,50.63992445203996,50.64757554796009,50.65000000000003,50.65000000000003,50.64668409559464,50.64526604546443,50.64223395453561,50.64081590440541,50.63750000000002,50.63714667426218,50.6336866590712,50.63333333333335,50.63261854383683,50.62300618489586,50.61757405598961,50.61568840874568,50.58830193413631,50.5870561387804,50.59227159288197,50.59010450575089,50.58387383355037,50.57165832519534,50.56727159288197,50.56606174045141,50.5631049262153,50.56159261067711,50.55616048177086,50.54792412651912,50.54383951822919,50.53949381510419,50.53133951822919,50.51336263020836,50.50893825954864,50.50833333333335,50.49166666666669,50.49076097276478,50.47278951009117,50.46471048990887,50.4561228434245,50.44387715657555,50.43528951009117,50.41352539062503,50.39778951009117,50.39241333007815,50.38528951009117,50.38137715657555,50.37570834689672,50.37429165310332,50.36706271701391,50.36306728786894,50.36250000000002,50.36285332573787,50.36631334092884,50.36701999240454,50.37048000759551,50.37083333333336,50.37083333333336,50.37083333333336,50.36666666666669,50.35833333333336,50.35416666666669,50.35353630913631,50.3381303575304,50.33681572808162,50.32441914876304,50.31706305609811,50.31035257975262,50.30456305609811,50.30087076822919,50.29936964246964,50.29646369086374,50.29583333333336,50.29526604546443,50.29223395453561,50.29076097276478,50.27278951009117,50.24804382324221,50.22278951009117,50.21887715657554,50.21028951009117,50.20637715657554,50.20322943793405,50.19258626302086,50.19085557725697,50.18675333658856,50.18137715657554,50.17695617675783,50.17304382324221,50.1686228434245,50.16346774631079,50.1619327121311,50.15473395453561,50.15359937879776,50.15776604546443,50.15890062120228,50.15473395453561,50.15345831976998,50.1465053982205,50.14526604546443,50.15359937879776,50.15473395453561,50.15056728786895,50.14943271213109,50.1410837809245,50.13528951009117,50.12721048990888,50.12083333333335,50.12024875217016,50.1154479980469,50.11054382324221,50.10088738335506,50.09909634060332,50.0843214246962,50.07278951009116,50.06741333007815,50.06267734103734,50.05890062120228,50.05748257107207,50.05416666666669,50.05381334092885,50.05035332573788,50.04964667426218,50.04131334092885,50.04201999240455,50.04548000759552,50.04618665907122,50.05035332573788,50.04964667426218,50.04201999240455,50.04131334092885,50.03751458062069,50.04201999240455,50.04131334092885,50.03714667426219,50.03785332573788,50.04131334092885,50.04201999240455,50.04548000759552,50.04583333333337,50.04618665907122,50.04964667426218,50.05035332573788,50.05381334092885,50.05451999240455,50.05798000759552,50.05833333333335,50.05080329047313,50.04104902479387,50.04238043891063,50.05478430853953,50.05354902479387,50.05061764187286,50.04907362196184,50.04259304470489,50.04104902479387,50.03811764187287,50.03682556152347,50.03132680257165,50.02592637803823,50.02438235812721,50.02021569146054,50.0214509752062,50.02438235812721,50.02500000000003,50.01840888129344,50.00659111870663,50.00174221462677,49.99790072970924,49.99201999240455,49.9916666666667,49.98835093180342,49.98658430311418,49.9666666666667,49.96335093180342,49.96250000000003,49.96164906819665,49.95501759847009,49.95359937879778,49.95056728786896,49.95000000000003,49.95035332573788,49.95381334092885,49.95451999240455,49.95831875271271,49.95451999240455,49.9541666666667,49.94244333902999,49.94102393256297,49.93814273410376,49.9368572658963,49.9339760674371,49.9320717705621,49.92532179090716,49.91869828965932,49.91282179090715,49.90779503716367,49.90480940077043,49.90352393256297,49.8993572658963,49.90064273410377,49.90352393256297,49.90480940077043,49.9089760674371,49.90769059922963,49.90480940077043,49.90327911376956,49.89380171034075,49.87603810628259,49.87373843722877,49.86880171034075,49.8666666666667,49.86601121690541,49.85898878309465,49.85767788357208,49.85065544976132,49.84934455023875,49.83398878309465,49.83267788357208,49.82462921142582,49.81454433865021,49.80628899468319,49.80204433865021,49.79236111111114,49.79101121690542,49.81045566134986,49.82425299750437,49.82500000000003,49.8243823581272,49.81728430853953,49.81604902479387,49.82090793185768,49.81450653076175,49.80928192138676,49.80753343370229,49.79536421034074,49.78958333333337,49.78549346923831,49.77620936517919,49.77283986409508,49.77082203262835,49.76882680257165,49.76250000000003,49.75872921413849,49.75463545057512,49.75890062120229,49.75869738950409,49.75867731223489,49.75776604546444,49.75359937879777,49.75473395453562,49.75776604546444,49.75904184977217,49.76608378092451,49.77443271213111,49.77556728786896,49.77859937879778,49.7791666666667,49.7791666666667,49.77695617675784,49.77157999674483,49.75612284342451,49.75221048990889,49.74362284342451,49.73824666341149,49.72278951009118,49.71471048990889,49.70089959038631,49.70000000000003,49.69964667426218,49.69584791395403,49.69964667426218,49.70035332573788,49.70381334092885,49.70451999240455,49.70035332573788,49.70000000000003,49.69668426513675,49.69526604546444,49.69223395453562,49.69109937879777,49.68390062120229,49.68276604546444,49.67973395453562,49.6791666666667,49.67881334092885,49.67535332573788,49.67464667426218,49.67118665907121,49.67083333333336,49.6673751831055,49.66609937879777]}]]],"X1","aoi",{"interactive":false,"className":"","pane":"tmap401","stroke":true,"color":"#A020F0","weight":2,"opacity":1,"fill":true,"fillColor":"#00000000","fillOpacity":1,"dashArray":"","smoothFactor":1,"noClip":false},null,null,null,{"interactive":false,"permanent":false,"direction":"auto","opacity":1,"offset":[0,0],"textsize":"10px","textOnly":false,"className":"","sticky":true},null]},{"method":"addScaleBar","args":[{"maxWidth":100,"metric":true,"imperial":true,"updateWhenIdle":true,"position":"bottomright"}]}],"fitBounds":[49.46425000000004,-120.07925,50.67325000000002,-118.7749166666666,[]],"limits":{"lat":[49.48750000000003,50.65000000000003],"lng":[-120.0541666666666,-118.8]}},"evals":[],"jsHooks":{"render":[{"code":"function(el, x, data) {\n  return (\n\t\t\t\t\t\tfunction(el, x) {\n\t\t\t\t\t\t\tvar tldiv = el.getElementsByClassName(\"leaflet-top leaflet-left\")[0];\n\t\t\t\t\t\t\tvar titlediv = document.createElement('div');\n\t\t\t\t\t\t\ttitlediv.className = \"info legend leaflet-control\";\n\t\t\t\t\t\t\ttitlediv.innerHTML = \"<b>AOI Waterhsed<\/b>\";\n\t\t\t\t\t\t\ttldiv.insertBefore(titlediv, tldiv.childNodes[0]);\n\t\t\t\t\t\t}).call(this.getMap(), el, x, data);\n}","data":null}]}}</script><p></p>
+</div>
+</div>
+</section>
+<section id="import-dem-data" class="level4">
+<h4 class="anchored" data-anchor-id="import-dem-data">Import DEM Data</h4>
+<p>Topography is a primary driver of fire behavior, influencing fire spread, intensity, and fuel moisture. This section details a reproducible workflow for acquiring Digital Elevation Model (DEM) data and its derivatives. The following chunk begins by acquiring a <code>DEM</code> raster for the <code>AOI</code> using the <code>elevatr</code> package <span class="citation" data-cites="elevatr">(<a href="#ref-elevatr" role="doc-biblioref">Hollister et al. 2023</a>)</span>. From this dataset, slope and aspect rasters were derived. All three layers were then processed using the <code>terra</code> package to ensure a consistent spatial alignment and extent. Make sure to toggle layers on and off to inspect visually.</p>
+<div class="cell">
+<div class="sourceCode cell-code" id="cb3"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a>elev  <span class="ot">=</span> elevatr<span class="sc">::</span><span class="fu">get_elev_raster</span>(aoi, <span class="at">z=</span><span class="dv">11</span>) <span class="co"># res==zoom -&gt; https://github.com/tilezen/joerd/blob/master/docs/data-sources.md#what-is-the-ground-resolution</span></span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a>raster<span class="sc">::</span><span class="fu">writeRaster</span>(elev, <span class="st">"./assets/TIF/elevation.tif"</span>, <span class="at">overwrite=</span>T)</span>
+<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a>slope <span class="ot">=</span> raster<span class="sc">::</span><span class="fu">terrain</span>(elev, </span>
+<span id="cb3-5"><a href="#cb3-5" aria-hidden="true" tabindex="-1"></a>  <span class="at">opt       =</span> <span class="st">"slope"</span>, </span>
+<span id="cb3-6"><a href="#cb3-6" aria-hidden="true" tabindex="-1"></a>  <span class="at">neighbors =</span> <span class="dv">8</span>,</span>
+<span id="cb3-7"><a href="#cb3-7" aria-hidden="true" tabindex="-1"></a>  <span class="at">overwrite =</span> T,</span>
+<span id="cb3-8"><a href="#cb3-8" aria-hidden="true" tabindex="-1"></a>  <span class="at">filename  =</span> <span class="st">"./assets/TIF/slope.tif"</span></span>
+<span id="cb3-9"><a href="#cb3-9" aria-hidden="true" tabindex="-1"></a>  )</span>
+<span id="cb3-10"><a href="#cb3-10" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb3-11"><a href="#cb3-11" aria-hidden="true" tabindex="-1"></a>aspect <span class="ot">=</span> raster<span class="sc">::</span><span class="fu">terrain</span>(elev, </span>
+<span id="cb3-12"><a href="#cb3-12" aria-hidden="true" tabindex="-1"></a>  <span class="at">opt       =</span> <span class="st">"aspect"</span>, </span>
+<span id="cb3-13"><a href="#cb3-13" aria-hidden="true" tabindex="-1"></a>  <span class="at">neighbors =</span> <span class="dv">8</span>,</span>
+<span id="cb3-14"><a href="#cb3-14" aria-hidden="true" tabindex="-1"></a>  <span class="at">overwrite =</span> T,</span>
+<span id="cb3-15"><a href="#cb3-15" aria-hidden="true" tabindex="-1"></a>  <span class="at">filename  =</span> <span class="st">"./assets/TIF/aspect.tif"</span></span>
+<span id="cb3-16"><a href="#cb3-16" aria-hidden="true" tabindex="-1"></a>  )</span>
+<span id="cb3-17"><a href="#cb3-17" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb3-18"><a href="#cb3-18" aria-hidden="true" tabindex="-1"></a><span class="co"># Tidy elevation rasters</span></span>
+<span id="cb3-19"><a href="#cb3-19" aria-hidden="true" tabindex="-1"></a>elev  <span class="ot">=</span> terra<span class="sc">::</span><span class="fu">rast</span>(<span class="st">"./assets/TIF/elevation.tif"</span>) <span class="sc">|&gt;</span> terra<span class="sc">::</span><span class="fu">project</span>(<span class="st">"EPSG:3857"</span>)</span>
+<span id="cb3-20"><a href="#cb3-20" aria-hidden="true" tabindex="-1"></a>slope <span class="ot">=</span> terra<span class="sc">::</span><span class="fu">rast</span>(<span class="st">"./assets/TIF/slope.tif"</span>) <span class="sc">|&gt;</span> terra<span class="sc">::</span><span class="fu">project</span>(<span class="st">"EPSG:3857"</span>)</span>
+<span id="cb3-21"><a href="#cb3-21" aria-hidden="true" tabindex="-1"></a>aspect<span class="ot">=</span> terra<span class="sc">::</span><span class="fu">rast</span>(<span class="st">"./assets/TIF/aspect.tif"</span>) <span class="sc">|&gt;</span> terra<span class="sc">::</span><span class="fu">project</span>(<span class="st">"EPSG:3857"</span>)</span>
+<span id="cb3-22"><a href="#cb3-22" aria-hidden="true" tabindex="-1"></a>slope <span class="ot">=</span> terra<span class="sc">::</span><span class="fu">resample</span>(slope, elev, <span class="at">method=</span><span class="st">"bilinear"</span>)</span>
+<span id="cb3-23"><a href="#cb3-23" aria-hidden="true" tabindex="-1"></a>aspect<span class="ot">=</span> terra<span class="sc">::</span><span class="fu">resample</span>(aspect, elev, <span class="at">method=</span><span class="st">"bilinear"</span>)</span>
+<span id="cb3-24"><a href="#cb3-24" aria-hidden="true" tabindex="-1"></a>slope <span class="ot">=</span> terra<span class="sc">::</span><span class="fu">mask</span>(slope, terra<span class="sc">::</span><span class="fu">vect</span>(sf<span class="sc">::</span><span class="fu">st_transform</span>(aoi, <span class="st">"EPSG:3857"</span>)))</span>
+<span id="cb3-25"><a href="#cb3-25" aria-hidden="true" tabindex="-1"></a>aspect<span class="ot">=</span> terra<span class="sc">::</span><span class="fu">mask</span>(aspect, terra<span class="sc">::</span><span class="fu">vect</span>(sf<span class="sc">::</span><span class="fu">st_transform</span>(aoi, <span class="st">"EPSG:3857"</span>)))</span>
+<span id="cb3-26"><a href="#cb3-26" aria-hidden="true" tabindex="-1"></a>elev  <span class="ot">=</span> terra<span class="sc">::</span><span class="fu">mask</span>(elev, terra<span class="sc">::</span><span class="fu">vect</span>(sf<span class="sc">::</span><span class="fu">st_transform</span>(aoi, <span class="st">"EPSG:3857"</span>)))</span>
+<span id="cb3-27"><a href="#cb3-27" aria-hidden="true" tabindex="-1"></a>raster<span class="sc">::</span><span class="fu">writeRaster</span>(elev, <span class="st">"./assets/TIF/elevation.tif"</span>, <span class="at">overwrite=</span>T)</span>
+<span id="cb3-28"><a href="#cb3-28" aria-hidden="true" tabindex="-1"></a>raster<span class="sc">::</span><span class="fu">writeRaster</span>(slope, <span class="st">"./assets/TIF/slope.tif"</span>, <span class="at">overwrite=</span>T)</span>
+<span id="cb3-29"><a href="#cb3-29" aria-hidden="true" tabindex="-1"></a>raster<span class="sc">::</span><span class="fu">writeRaster</span>(aspect, <span class="st">"./assets/TIF/aspect.tif"</span>, <span class="at">overwrite=</span>T)</span>
+<span id="cb3-30"><a href="#cb3-30" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb3-31"><a href="#cb3-31" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb3-32"><a href="#cb3-32" aria-hidden="true" tabindex="-1"></a>tmap<span class="sc">::</span><span class="fu">tm_shape</span>(elev)<span class="sc">+</span> <span class="fu">tm_raster</span>(</span>
+<span id="cb3-33"><a href="#cb3-33" aria-hidden="true" tabindex="-1"></a>    <span class="at">style=</span> <span class="st">"cont"</span>, <span class="at">title=</span><span class="st">"Elevation ASL"</span>, <span class="at">palette=</span><span class="st">"viridis"</span>)<span class="sc">+</span></span>
+<span id="cb3-34"><a href="#cb3-34" aria-hidden="true" tabindex="-1"></a>  tmap<span class="sc">::</span><span class="fu">tm_shape</span>(slope)<span class="sc">+</span> <span class="fu">tm_raster</span>(</span>
+<span id="cb3-35"><a href="#cb3-35" aria-hidden="true" tabindex="-1"></a>    <span class="at">style=</span> <span class="st">"cont"</span>, <span class="at">title=</span><span class="st">"Slope"</span>, <span class="at">palette=</span><span class="st">"Oranges"</span>) <span class="sc">+</span></span>
+<span id="cb3-36"><a href="#cb3-36" aria-hidden="true" tabindex="-1"></a>  tmap<span class="sc">::</span><span class="fu">tm_shape</span>(aoi)<span class="sc">+</span> <span class="fu">tm_borders</span>(<span class="at">col=</span><span class="st">"purple"</span>, <span class="at">lwd =</span> <span class="dv">2</span>) <span class="sc">+</span></span>
+<span id="cb3-37"><a href="#cb3-37" aria-hidden="true" tabindex="-1"></a>  tmap<span class="sc">::</span><span class="fu">tm_compass</span>(<span class="at">type =</span> <span class="st">"8star"</span>, <span class="at">position =</span> <span class="fu">c</span>(<span class="st">"left"</span>, <span class="st">"top"</span>)) <span class="sc">+</span></span>
+<span id="cb3-38"><a href="#cb3-38" aria-hidden="true" tabindex="-1"></a>  tmap<span class="sc">::</span><span class="fu">tm_scale_bar</span>(<span class="fu">c</span>(<span class="dv">0</span>, <span class="dv">10</span>, <span class="dv">20</span>, <span class="dv">40</span>), <span class="at">position =</span> <span class="fu">c</span>(<span class="st">"RIGHT"</span>, <span class="st">"BOTTOM"</span>), <span class="at">text.size =</span> .<span class="dv">5</span>) <span class="sc">+</span></span>
+<span id="cb3-39"><a href="#cb3-39" aria-hidden="true" tabindex="-1"></a>  tmap<span class="sc">::</span><span class="fu">tm_title</span>(<span class="st">"Elevation Rasters"</span>, <span class="at">size=</span><span class="fl">0.8</span>) <span class="sc">+</span></span>
+<span id="cb3-40"><a href="#cb3-40" aria-hidden="true" tabindex="-1"></a>  tmap<span class="sc">::</span><span class="fu">tm_basemap</span>(<span class="st">"Esri.WorldImagery"</span>) </span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+</div>
+<p><img src="assets/PNG/elevation-covariates.png" class="img-fluid"></p>
+</section>
+<section id="import-climate-data" class="level4">
+<h4 class="anchored" data-anchor-id="import-climate-data">Import Climate Data</h4>
+<p>Climate data, a fundamental input for wildfire weather calculations, is sourced from Environment and Climate Change Canada using the <code>weathercan</code> package. This approach replaces the manual data sourcing from platforms with reproducible, verifiable solution. The workflow begins by searching for all weather stations within a specified radius of the AOI. Hourly data for these stations is downloaded for the defined date range and then aggregated to a single mean value for each station for the target period. The cleaned, point-based spatial data is converted into continuous raster layers for each input variable, which are derived using Inverse Distance Weighting (IDW) method via a <code>gstat</code> model and the <code>terra::interpolate</code> function. The resulting outputs of mean daily temperature, precipitation, relative humidity, and wind speed are then masked to the AOI and saved for use in the next stages of the analysis.</p>
+<div class="cell">
+<div class="sourceCode cell-code" id="cb4"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Search weather stations</span></span>
+<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a>stations_100km <span class="ot">=</span> weathercan<span class="sc">::</span><span class="fu">stations_search</span>(</span>
+<span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a>  <span class="at">coords  =</span> <span class="fu">c</span>(<span class="fl">49.95</span>,<span class="sc">-</span><span class="fl">119.43</span>), </span>
+<span id="cb4-4"><a href="#cb4-4" aria-hidden="true" tabindex="-1"></a>  <span class="at">interval=</span> <span class="st">"day"</span>,</span>
+<span id="cb4-5"><a href="#cb4-5" aria-hidden="true" tabindex="-1"></a>  <span class="at">dist    =</span> <span class="dv">100</span>)</span>
+<span id="cb4-6"><a href="#cb4-6" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-7"><a href="#cb4-7" aria-hidden="true" tabindex="-1"></a><span class="co"># Parse by station</span></span>
+<span id="cb4-8"><a href="#cb4-8" aria-hidden="true" tabindex="-1"></a>stations_ids_unique <span class="ot">&lt;-</span> stations_100km <span class="sc">|&gt;</span></span>
+<span id="cb4-9"><a href="#cb4-9" aria-hidden="true" tabindex="-1"></a>  dplyr<span class="sc">::</span><span class="fu">pull</span>(station_id) <span class="sc">|&gt;</span> <span class="fu">unique</span>()</span>
+<span id="cb4-10"><a href="#cb4-10" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-11"><a href="#cb4-11" aria-hidden="true" tabindex="-1"></a><span class="co"># Download data for all selected stations</span></span>
+<span id="cb4-12"><a href="#cb4-12" aria-hidden="true" tabindex="-1"></a>climate_tbl <span class="ot">&lt;-</span> weathercan<span class="sc">::</span><span class="fu">weather_dl</span>(</span>
+<span id="cb4-13"><a href="#cb4-13" aria-hidden="true" tabindex="-1"></a>  <span class="at">station_ids =</span> stations_ids_unique,</span>
+<span id="cb4-14"><a href="#cb4-14" aria-hidden="true" tabindex="-1"></a>  <span class="at">start =</span> <span class="st">"2021-06-01"</span>,</span>
+<span id="cb4-15"><a href="#cb4-15" aria-hidden="true" tabindex="-1"></a>  <span class="at">end =</span> <span class="st">"2021-10-01"</span>,</span>
+<span id="cb4-16"><a href="#cb4-16" aria-hidden="true" tabindex="-1"></a>  <span class="at">interval =</span> <span class="st">"hour"</span>) <span class="co"># relative humidity in hourly only</span></span>
+<span id="cb4-17"><a href="#cb4-17" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-18"><a href="#cb4-18" aria-hidden="true" tabindex="-1"></a><span class="co"># Aggregate by station</span></span>
+<span id="cb4-19"><a href="#cb4-19" aria-hidden="true" tabindex="-1"></a>aggregated_data <span class="ot">&lt;-</span> climate_tbl <span class="sc">|&gt;</span></span>
+<span id="cb4-20"><a href="#cb4-20" aria-hidden="true" tabindex="-1"></a>  dplyr<span class="sc">::</span><span class="fu">group_by</span>(station_id, lat, lon) <span class="sc">|&gt;</span></span>
+<span id="cb4-21"><a href="#cb4-21" aria-hidden="true" tabindex="-1"></a>  dplyr<span class="sc">::</span><span class="fu">summarise</span>(</span>
+<span id="cb4-22"><a href="#cb4-22" aria-hidden="true" tabindex="-1"></a>    <span class="at">mean_temp =</span> <span class="fu">mean</span>(temp, <span class="at">na.rm =</span> <span class="cn">TRUE</span>),</span>
+<span id="cb4-23"><a href="#cb4-23" aria-hidden="true" tabindex="-1"></a>    <span class="at">mean_prec =</span> <span class="fu">mean</span>(prec_amt, <span class="at">na.rm =</span> <span class="cn">TRUE</span>),</span>
+<span id="cb4-24"><a href="#cb4-24" aria-hidden="true" tabindex="-1"></a>    <span class="at">mean_rh   =</span> <span class="fu">mean</span>(rel_hum, <span class="at">na.rm =</span> <span class="cn">TRUE</span>),</span>
+<span id="cb4-25"><a href="#cb4-25" aria-hidden="true" tabindex="-1"></a>    <span class="at">mean_ws   =</span> <span class="fu">mean</span>(wind_spd, <span class="at">na.rm =</span> <span class="cn">TRUE</span>)</span>
+<span id="cb4-26"><a href="#cb4-26" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">|&gt;</span></span>
+<span id="cb4-27"><a href="#cb4-27" aria-hidden="true" tabindex="-1"></a>  dplyr<span class="sc">::</span><span class="fu">ungroup</span>()</span>
+<span id="cb4-28"><a href="#cb4-28" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-29"><a href="#cb4-29" aria-hidden="true" tabindex="-1"></a><span class="co"># Convert to spatial and filter missing stations</span></span>
+<span id="cb4-30"><a href="#cb4-30" aria-hidden="true" tabindex="-1"></a>climate_sf <span class="ot">&lt;-</span> aggregated_data <span class="sc">|&gt;</span></span>
+<span id="cb4-31"><a href="#cb4-31" aria-hidden="true" tabindex="-1"></a>  dplyr<span class="sc">::</span><span class="fu">filter</span>(</span>
+<span id="cb4-32"><a href="#cb4-32" aria-hidden="true" tabindex="-1"></a>    <span class="sc">!</span><span class="fu">is.nan</span>(mean_temp),</span>
+<span id="cb4-33"><a href="#cb4-33" aria-hidden="true" tabindex="-1"></a>    <span class="sc">!</span><span class="fu">is.nan</span>(mean_prec),</span>
+<span id="cb4-34"><a href="#cb4-34" aria-hidden="true" tabindex="-1"></a>    <span class="sc">!</span><span class="fu">is.nan</span>(mean_rh),</span>
+<span id="cb4-35"><a href="#cb4-35" aria-hidden="true" tabindex="-1"></a>    <span class="sc">!</span><span class="fu">is.nan</span>(mean_ws)</span>
+<span id="cb4-36"><a href="#cb4-36" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">|&gt;</span></span>
+<span id="cb4-37"><a href="#cb4-37" aria-hidden="true" tabindex="-1"></a>  sf<span class="sc">::</span><span class="fu">st_as_sf</span>(</span>
+<span id="cb4-38"><a href="#cb4-38" aria-hidden="true" tabindex="-1"></a>    <span class="at">coords =</span> <span class="fu">c</span>(<span class="st">"lon"</span>, <span class="st">"lat"</span>),</span>
+<span id="cb4-39"><a href="#cb4-39" aria-hidden="true" tabindex="-1"></a>    <span class="at">crs =</span> <span class="dv">4326</span></span>
+<span id="cb4-40"><a href="#cb4-40" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">|&gt;</span></span>
+<span id="cb4-41"><a href="#cb4-41" aria-hidden="true" tabindex="-1"></a>  sf<span class="sc">::</span><span class="fu">st_transform</span>(<span class="st">"EPSG:3857"</span>)</span>
+<span id="cb4-42"><a href="#cb4-42" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-43"><a href="#cb4-43" aria-hidden="true" tabindex="-1"></a><span class="co"># Derive raster template to interpolate on top of</span></span>
+<span id="cb4-44"><a href="#cb4-44" aria-hidden="true" tabindex="-1"></a>raster_template <span class="ot">&lt;-</span> terra<span class="sc">::</span><span class="fu">rast</span>(<span class="st">"./assets/TIF/elevation.tif"</span>)</span>
+<span id="cb4-45"><a href="#cb4-45" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-46"><a href="#cb4-46" aria-hidden="true" tabindex="-1"></a><span class="co"># Derive function to handle `sf` weather station data</span></span>
+<span id="cb4-47"><a href="#cb4-47" aria-hidden="true" tabindex="-1"></a>interpolate_stations <span class="ot">&lt;-</span> <span class="cf">function</span>(model, x, crs, ...) {</span>
+<span id="cb4-48"><a href="#cb4-48" aria-hidden="true" tabindex="-1"></a>    v <span class="ot">&lt;-</span> <span class="fu">st_as_sf</span>(x, <span class="at">coords =</span> <span class="fu">c</span>(<span class="st">"x"</span>, <span class="st">"y"</span>), <span class="at">crs =</span> crs)</span>
+<span id="cb4-49"><a href="#cb4-49" aria-hidden="true" tabindex="-1"></a>    p <span class="ot">&lt;-</span> <span class="fu">predict</span>(model, v, ...)</span>
+<span id="cb4-50"><a href="#cb4-50" aria-hidden="true" tabindex="-1"></a>    <span class="fu">as.data.frame</span>(p)[, <span class="dv">1</span><span class="sc">:</span><span class="dv">2</span>]</span>
+<span id="cb4-51"><a href="#cb4-51" aria-hidden="true" tabindex="-1"></a>  }</span>
+<span id="cb4-52"><a href="#cb4-52" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-53"><a href="#cb4-53" aria-hidden="true" tabindex="-1"></a><span class="co"># Create Inverse Distance Weighting models using gstat.pkg</span></span>
+<span id="cb4-54"><a href="#cb4-54" aria-hidden="true" tabindex="-1"></a>temp_idw <span class="ot">&lt;-</span> <span class="fu">gstat</span>(</span>
+<span id="cb4-55"><a href="#cb4-55" aria-hidden="true" tabindex="-1"></a>  <span class="at">formula =</span> mean_temp <span class="sc">~</span> <span class="dv">1</span>, </span>
+<span id="cb4-56"><a href="#cb4-56" aria-hidden="true" tabindex="-1"></a>  <span class="at">locations =</span> climate_sf,</span>
+<span id="cb4-57"><a href="#cb4-57" aria-hidden="true" tabindex="-1"></a>  <span class="at">nmax =</span> <span class="dv">8</span>, </span>
+<span id="cb4-58"><a href="#cb4-58" aria-hidden="true" tabindex="-1"></a>  <span class="at">set =</span> <span class="fu">list</span>(<span class="at">idp =</span> <span class="fl">2.0</span>) </span>
+<span id="cb4-59"><a href="#cb4-59" aria-hidden="true" tabindex="-1"></a>  )</span>
+<span id="cb4-60"><a href="#cb4-60" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-61"><a href="#cb4-61" aria-hidden="true" tabindex="-1"></a>prec_idw <span class="ot">&lt;-</span> <span class="fu">gstat</span>(</span>
+<span id="cb4-62"><a href="#cb4-62" aria-hidden="true" tabindex="-1"></a>  <span class="at">formula =</span> mean_prec <span class="sc">~</span> <span class="dv">1</span>, </span>
+<span id="cb4-63"><a href="#cb4-63" aria-hidden="true" tabindex="-1"></a>  <span class="at">locations =</span> climate_sf,</span>
+<span id="cb4-64"><a href="#cb4-64" aria-hidden="true" tabindex="-1"></a>  <span class="at">nmax =</span> <span class="dv">8</span>, </span>
+<span id="cb4-65"><a href="#cb4-65" aria-hidden="true" tabindex="-1"></a>  <span class="at">set =</span> <span class="fu">list</span>(<span class="at">idp =</span> <span class="fl">2.0</span>) </span>
+<span id="cb4-66"><a href="#cb4-66" aria-hidden="true" tabindex="-1"></a>  )</span>
+<span id="cb4-67"><a href="#cb4-67" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-68"><a href="#cb4-68" aria-hidden="true" tabindex="-1"></a>rh_idw <span class="ot">&lt;-</span> <span class="fu">gstat</span>(</span>
+<span id="cb4-69"><a href="#cb4-69" aria-hidden="true" tabindex="-1"></a>  <span class="at">formula =</span> mean_rh <span class="sc">~</span> <span class="dv">1</span>, </span>
+<span id="cb4-70"><a href="#cb4-70" aria-hidden="true" tabindex="-1"></a>  <span class="at">locations =</span> climate_sf,</span>
+<span id="cb4-71"><a href="#cb4-71" aria-hidden="true" tabindex="-1"></a>  <span class="at">nmax =</span> <span class="dv">8</span>, </span>
+<span id="cb4-72"><a href="#cb4-72" aria-hidden="true" tabindex="-1"></a>  <span class="at">set =</span> <span class="fu">list</span>(<span class="at">idp =</span> <span class="fl">2.0</span>) </span>
+<span id="cb4-73"><a href="#cb4-73" aria-hidden="true" tabindex="-1"></a>  )</span>
+<span id="cb4-74"><a href="#cb4-74" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-75"><a href="#cb4-75" aria-hidden="true" tabindex="-1"></a>ws_idw <span class="ot">&lt;-</span> <span class="fu">gstat</span>(</span>
+<span id="cb4-76"><a href="#cb4-76" aria-hidden="true" tabindex="-1"></a>  <span class="at">formula =</span> mean_ws <span class="sc">~</span> <span class="dv">1</span>, </span>
+<span id="cb4-77"><a href="#cb4-77" aria-hidden="true" tabindex="-1"></a>  <span class="at">locations =</span> climate_sf,</span>
+<span id="cb4-78"><a href="#cb4-78" aria-hidden="true" tabindex="-1"></a>  <span class="at">nmax =</span> <span class="dv">8</span>, </span>
+<span id="cb4-79"><a href="#cb4-79" aria-hidden="true" tabindex="-1"></a>  <span class="at">set =</span> <span class="fu">list</span>(<span class="at">idp =</span> <span class="fl">2.0</span>) </span>
+<span id="cb4-80"><a href="#cb4-80" aria-hidden="true" tabindex="-1"></a>  )</span>
+<span id="cb4-81"><a href="#cb4-81" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-82"><a href="#cb4-82" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-83"><a href="#cb4-83" aria-hidden="true" tabindex="-1"></a><span class="co"># Spatially interpolate using terra.pkg</span></span>
+<span id="cb4-84"><a href="#cb4-84" aria-hidden="true" tabindex="-1"></a>temp_rast <span class="ot">&lt;-</span> terra<span class="sc">::</span><span class="fu">interpolate</span>(</span>
+<span id="cb4-85"><a href="#cb4-85" aria-hidden="true" tabindex="-1"></a>  <span class="at">object =</span> raster_template,</span>
+<span id="cb4-86"><a href="#cb4-86" aria-hidden="true" tabindex="-1"></a>  <span class="at">model =</span> temp_idw,</span>
+<span id="cb4-87"><a href="#cb4-87" aria-hidden="true" tabindex="-1"></a>  <span class="at">fun =</span> interpolate_stations,</span>
+<span id="cb4-88"><a href="#cb4-88" aria-hidden="true" tabindex="-1"></a>  <span class="at">crs =</span> <span class="st">"EPSG:3857"</span>,</span>
+<span id="cb4-89"><a href="#cb4-89" aria-hidden="true" tabindex="-1"></a>  <span class="at">debug.level =</span> <span class="dv">0</span></span>
+<span id="cb4-90"><a href="#cb4-90" aria-hidden="true" tabindex="-1"></a>)</span>
+<span id="cb4-91"><a href="#cb4-91" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-92"><a href="#cb4-92" aria-hidden="true" tabindex="-1"></a>prec_rast <span class="ot">&lt;-</span> terra<span class="sc">::</span><span class="fu">interpolate</span>(</span>
+<span id="cb4-93"><a href="#cb4-93" aria-hidden="true" tabindex="-1"></a>  <span class="at">object =</span> raster_template,</span>
+<span id="cb4-94"><a href="#cb4-94" aria-hidden="true" tabindex="-1"></a>  <span class="at">model =</span> prec_idw,</span>
+<span id="cb4-95"><a href="#cb4-95" aria-hidden="true" tabindex="-1"></a>  <span class="at">fun =</span> interpolate_stations,</span>
+<span id="cb4-96"><a href="#cb4-96" aria-hidden="true" tabindex="-1"></a>  <span class="at">crs =</span> <span class="st">"EPSG:3857"</span>,</span>
+<span id="cb4-97"><a href="#cb4-97" aria-hidden="true" tabindex="-1"></a>  <span class="at">debug.level =</span> <span class="dv">0</span></span>
+<span id="cb4-98"><a href="#cb4-98" aria-hidden="true" tabindex="-1"></a>)</span>
+<span id="cb4-99"><a href="#cb4-99" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-100"><a href="#cb4-100" aria-hidden="true" tabindex="-1"></a>rh_rast <span class="ot">&lt;-</span> terra<span class="sc">::</span><span class="fu">interpolate</span>(</span>
+<span id="cb4-101"><a href="#cb4-101" aria-hidden="true" tabindex="-1"></a>  <span class="at">object =</span> raster_template,</span>
+<span id="cb4-102"><a href="#cb4-102" aria-hidden="true" tabindex="-1"></a>  <span class="at">model =</span> rh_idw,</span>
+<span id="cb4-103"><a href="#cb4-103" aria-hidden="true" tabindex="-1"></a>  <span class="at">fun =</span> interpolate_stations,</span>
+<span id="cb4-104"><a href="#cb4-104" aria-hidden="true" tabindex="-1"></a>  <span class="at">crs =</span> <span class="st">"EPSG:3857"</span>,</span>
+<span id="cb4-105"><a href="#cb4-105" aria-hidden="true" tabindex="-1"></a>  <span class="at">debug.level =</span> <span class="dv">0</span></span>
+<span id="cb4-106"><a href="#cb4-106" aria-hidden="true" tabindex="-1"></a>)</span>
+<span id="cb4-107"><a href="#cb4-107" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-108"><a href="#cb4-108" aria-hidden="true" tabindex="-1"></a>ws_rast <span class="ot">&lt;-</span> terra<span class="sc">::</span><span class="fu">interpolate</span>(</span>
+<span id="cb4-109"><a href="#cb4-109" aria-hidden="true" tabindex="-1"></a>  <span class="at">object =</span> raster_template,</span>
+<span id="cb4-110"><a href="#cb4-110" aria-hidden="true" tabindex="-1"></a>  <span class="at">model =</span> ws_idw,</span>
+<span id="cb4-111"><a href="#cb4-111" aria-hidden="true" tabindex="-1"></a>  <span class="at">fun =</span> interpolate_stations,</span>
+<span id="cb4-112"><a href="#cb4-112" aria-hidden="true" tabindex="-1"></a>  <span class="at">crs =</span> <span class="st">"EPSG:3857"</span>,</span>
+<span id="cb4-113"><a href="#cb4-113" aria-hidden="true" tabindex="-1"></a>  <span class="at">debug.level =</span> <span class="dv">0</span></span>
+<span id="cb4-114"><a href="#cb4-114" aria-hidden="true" tabindex="-1"></a>)</span>
+<span id="cb4-115"><a href="#cb4-115" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-116"><a href="#cb4-116" aria-hidden="true" tabindex="-1"></a><span class="co"># Tidy, save, and visualize</span></span>
+<span id="cb4-117"><a href="#cb4-117" aria-hidden="true" tabindex="-1"></a>temp    <span class="ot">=</span> terra<span class="sc">::</span><span class="fu">mask</span>(temp_rast, terra<span class="sc">::</span><span class="fu">vect</span>(sf<span class="sc">::</span><span class="fu">st_transform</span>(aoi, <span class="st">"EPSG:3857"</span>)))</span>
+<span id="cb4-118"><a href="#cb4-118" aria-hidden="true" tabindex="-1"></a>prec    <span class="ot">=</span> terra<span class="sc">::</span><span class="fu">mask</span>(prec_rast, terra<span class="sc">::</span><span class="fu">vect</span>(sf<span class="sc">::</span><span class="fu">st_transform</span>(aoi, <span class="st">"EPSG:3857"</span>)))</span>
+<span id="cb4-119"><a href="#cb4-119" aria-hidden="true" tabindex="-1"></a>rh      <span class="ot">=</span> terra<span class="sc">::</span><span class="fu">mask</span>(rh_rast, terra<span class="sc">::</span><span class="fu">vect</span>(sf<span class="sc">::</span><span class="fu">st_transform</span>(aoi, <span class="st">"EPSG:3857"</span>)))</span>
+<span id="cb4-120"><a href="#cb4-120" aria-hidden="true" tabindex="-1"></a>ws      <span class="ot">=</span> terra<span class="sc">::</span><span class="fu">mask</span>(ws_rast, terra<span class="sc">::</span><span class="fu">vect</span>(sf<span class="sc">::</span><span class="fu">st_transform</span>(aoi, <span class="st">"EPSG:3857"</span>)))</span>
+<span id="cb4-121"><a href="#cb4-121" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-122"><a href="#cb4-122" aria-hidden="true" tabindex="-1"></a>terra<span class="sc">::</span><span class="fu">writeRaster</span>(temp, <span class="st">"./assets/TIF/temp.tif"</span>, <span class="at">overwrite=</span>T)</span>
+<span id="cb4-123"><a href="#cb4-123" aria-hidden="true" tabindex="-1"></a>terra<span class="sc">::</span><span class="fu">writeRaster</span>(prec, <span class="st">"./assets/TIF/prec.tif"</span>, <span class="at">overwrite=</span>T)</span>
+<span id="cb4-124"><a href="#cb4-124" aria-hidden="true" tabindex="-1"></a>terra<span class="sc">::</span><span class="fu">writeRaster</span>(rh, <span class="st">"./assets/TIF/rh.tif"</span>, <span class="at">overwrite=</span>T)</span>
+<span id="cb4-125"><a href="#cb4-125" aria-hidden="true" tabindex="-1"></a>terra<span class="sc">::</span><span class="fu">writeRaster</span>(ws, <span class="st">"./assets/TIF/ws.tif"</span>, <span class="at">overwrite=</span>T)</span>
+<span id="cb4-126"><a href="#cb4-126" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-127"><a href="#cb4-127" aria-hidden="true" tabindex="-1"></a>tmap<span class="sc">::</span><span class="fu">tmap_mode</span>(<span class="st">"plot"</span>)</span>
+<span id="cb4-128"><a href="#cb4-128" aria-hidden="true" tabindex="-1"></a>tmap<span class="sc">::</span><span class="fu">tm_shape</span>(temp)<span class="sc">+</span> <span class="fu">tm_raster</span>(<span class="at">style=</span> <span class="st">"cont"</span>, </span>
+<span id="cb4-129"><a href="#cb4-129" aria-hidden="true" tabindex="-1"></a>  <span class="at">title=</span><span class="st">"Mean Daily Temperature (°C 2m AGL)"</span>, <span class="at">palette=</span><span class="st">"Oranges"</span>)<span class="sc">+</span></span>
+<span id="cb4-130"><a href="#cb4-130" aria-hidden="true" tabindex="-1"></a>  tmap<span class="sc">::</span><span class="fu">tm_shape</span>(aoi)<span class="sc">+</span> <span class="fu">tm_borders</span>(<span class="at">col=</span><span class="st">"purple"</span>, <span class="at">lwd =</span> <span class="dv">2</span>) <span class="sc">+</span></span>
+<span id="cb4-131"><a href="#cb4-131" aria-hidden="true" tabindex="-1"></a>  tmap<span class="sc">::</span><span class="fu">tm_compass</span>(<span class="at">color.dark=</span><span class="st">"gray60"</span>,<span class="at">text.color=</span><span class="st">"gray60"</span>,<span class="at">position=</span><span class="fu">c</span>(<span class="st">"RIGHT"</span>,<span class="st">"top"</span>))<span class="sc">+</span></span>
+<span id="cb4-132"><a href="#cb4-132" aria-hidden="true" tabindex="-1"></a>  tmap<span class="sc">::</span><span class="fu">tm_graticules</span>(<span class="at">lines=</span>T,<span class="at">labels.rot=</span><span class="fu">c</span>(<span class="dv">0</span>,<span class="dv">90</span>),<span class="at">lwd=</span><span class="fl">0.2</span>) <span class="sc">+</span></span>
+<span id="cb4-133"><a href="#cb4-133" aria-hidden="true" tabindex="-1"></a>  tmap<span class="sc">::</span><span class="fu">tm_scale_bar</span>(<span class="fu">c</span>(<span class="dv">0</span>, <span class="dv">10</span>, <span class="dv">20</span>, <span class="dv">40</span>), <span class="at">position =</span> <span class="fu">c</span>(<span class="st">"RIGHT"</span>, <span class="st">"BOTTOM"</span>), <span class="at">text.size =</span> .<span class="dv">5</span>) </span>
+<span id="cb4-134"><a href="#cb4-134" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-135"><a href="#cb4-135" aria-hidden="true" tabindex="-1"></a>tmap<span class="sc">::</span><span class="fu">tm_shape</span>(prec)<span class="sc">+</span> <span class="fu">tm_raster</span>(<span class="at">style=</span> <span class="st">"cont"</span>, </span>
+<span id="cb4-136"><a href="#cb4-136" aria-hidden="true" tabindex="-1"></a>  <span class="at">title=</span><span class="st">"Mean Daily Precipitation (mm^3/day)"</span>, <span class="at">palette=</span><span class="st">"Oranges"</span>) <span class="sc">+</span></span>
+<span id="cb4-137"><a href="#cb4-137" aria-hidden="true" tabindex="-1"></a>  tmap<span class="sc">::</span><span class="fu">tm_shape</span>(aoi)<span class="sc">+</span> <span class="fu">tm_borders</span>(<span class="at">col=</span><span class="st">"purple"</span>, <span class="at">lwd =</span> <span class="dv">2</span>) <span class="sc">+</span></span>
+<span id="cb4-138"><a href="#cb4-138" aria-hidden="true" tabindex="-1"></a>  tmap<span class="sc">::</span><span class="fu">tm_compass</span>(<span class="at">color.dark=</span><span class="st">"gray60"</span>,<span class="at">text.color=</span><span class="st">"gray60"</span>,<span class="at">position=</span><span class="fu">c</span>(<span class="st">"RIGHT"</span>,<span class="st">"top"</span>))<span class="sc">+</span></span>
+<span id="cb4-139"><a href="#cb4-139" aria-hidden="true" tabindex="-1"></a>  tmap<span class="sc">::</span><span class="fu">tm_graticules</span>(<span class="at">lines=</span>T,<span class="at">labels.rot=</span><span class="fu">c</span>(<span class="dv">0</span>,<span class="dv">90</span>),<span class="at">lwd=</span><span class="fl">0.2</span>) <span class="sc">+</span></span>
+<span id="cb4-140"><a href="#cb4-140" aria-hidden="true" tabindex="-1"></a>  tmap<span class="sc">::</span><span class="fu">tm_scale_bar</span>(<span class="fu">c</span>(<span class="dv">0</span>, <span class="dv">10</span>, <span class="dv">20</span>, <span class="dv">40</span>), <span class="at">position =</span> <span class="fu">c</span>(<span class="st">"RIGHT"</span>, <span class="st">"BOTTOM"</span>), <span class="at">text.size =</span> .<span class="dv">5</span>) </span>
+<span id="cb4-141"><a href="#cb4-141" aria-hidden="true" tabindex="-1"></a>  </span>
+<span id="cb4-142"><a href="#cb4-142" aria-hidden="true" tabindex="-1"></a>tmap<span class="sc">::</span><span class="fu">tm_shape</span>(rh)<span class="sc">+</span> <span class="fu">tm_raster</span>(<span class="at">style=</span> <span class="st">"cont"</span>, </span>
+<span id="cb4-143"><a href="#cb4-143" aria-hidden="true" tabindex="-1"></a>  <span class="at">title=</span><span class="st">"Relative Humidity (NCDC 2m AGL)"</span>, <span class="at">palette=</span><span class="st">"Oranges"</span>) <span class="sc">+</span></span>
+<span id="cb4-144"><a href="#cb4-144" aria-hidden="true" tabindex="-1"></a>  tmap<span class="sc">::</span><span class="fu">tm_shape</span>(aoi)<span class="sc">+</span> <span class="fu">tm_borders</span>(<span class="at">col=</span><span class="st">"purple"</span>, <span class="at">lwd =</span> <span class="dv">2</span>) <span class="sc">+</span></span>
+<span id="cb4-145"><a href="#cb4-145" aria-hidden="true" tabindex="-1"></a>  tmap<span class="sc">::</span><span class="fu">tm_compass</span>(<span class="at">color.dark=</span><span class="st">"gray60"</span>,<span class="at">text.color=</span><span class="st">"gray60"</span>,<span class="at">position=</span><span class="fu">c</span>(<span class="st">"RIGHT"</span>,<span class="st">"top"</span>))<span class="sc">+</span></span>
+<span id="cb4-146"><a href="#cb4-146" aria-hidden="true" tabindex="-1"></a>  tmap<span class="sc">::</span><span class="fu">tm_graticules</span>(<span class="at">lines=</span>T,<span class="at">labels.rot=</span><span class="fu">c</span>(<span class="dv">0</span>,<span class="dv">90</span>),<span class="at">lwd=</span><span class="fl">0.2</span>) <span class="sc">+</span></span>
+<span id="cb4-147"><a href="#cb4-147" aria-hidden="true" tabindex="-1"></a>  tmap<span class="sc">::</span><span class="fu">tm_scale_bar</span>(<span class="fu">c</span>(<span class="dv">0</span>, <span class="dv">10</span>, <span class="dv">20</span>, <span class="dv">40</span>), <span class="at">position =</span> <span class="fu">c</span>(<span class="st">"RIGHT"</span>, <span class="st">"BOTTOM"</span>), <span class="at">text.size =</span> .<span class="dv">5</span>) </span>
+<span id="cb4-148"><a href="#cb4-148" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-149"><a href="#cb4-149" aria-hidden="true" tabindex="-1"></a>tmap<span class="sc">::</span><span class="fu">tm_shape</span>(ws)<span class="sc">+</span> <span class="fu">tm_raster</span>(<span class="at">style=</span> <span class="st">"cont"</span>, </span>
+<span id="cb4-150"><a href="#cb4-150" aria-hidden="true" tabindex="-1"></a>  <span class="at">title=</span><span class="st">"Wind Speed (m/s 10m AGL)"</span>, <span class="at">palette=</span><span class="st">"Oranges"</span>) <span class="sc">+</span></span>
+<span id="cb4-151"><a href="#cb4-151" aria-hidden="true" tabindex="-1"></a>  tmap<span class="sc">::</span><span class="fu">tm_shape</span>(aoi)<span class="sc">+</span> <span class="fu">tm_borders</span>(<span class="at">col=</span><span class="st">"purple"</span>, <span class="at">lwd =</span> <span class="dv">2</span>) <span class="sc">+</span></span>
+<span id="cb4-152"><a href="#cb4-152" aria-hidden="true" tabindex="-1"></a>  tmap<span class="sc">::</span><span class="fu">tm_compass</span>(<span class="at">color.dark=</span><span class="st">"gray60"</span>,<span class="at">text.color=</span><span class="st">"gray60"</span>,<span class="at">position=</span><span class="fu">c</span>(<span class="st">"RIGHT"</span>,<span class="st">"top"</span>))<span class="sc">+</span></span>
+<span id="cb4-153"><a href="#cb4-153" aria-hidden="true" tabindex="-1"></a>  tmap<span class="sc">::</span><span class="fu">tm_graticules</span>(<span class="at">lines=</span>T,<span class="at">labels.rot=</span><span class="fu">c</span>(<span class="dv">0</span>,<span class="dv">90</span>),<span class="at">lwd=</span><span class="fl">0.2</span>) <span class="sc">+</span></span>
+<span id="cb4-154"><a href="#cb4-154" aria-hidden="true" tabindex="-1"></a>  tmap<span class="sc">::</span><span class="fu">tm_scale_bar</span>(<span class="fu">c</span>(<span class="dv">0</span>, <span class="dv">10</span>, <span class="dv">20</span>, <span class="dv">40</span>), <span class="at">position =</span> <span class="fu">c</span>(<span class="st">"RIGHT"</span>, <span class="st">"BOTTOM"</span>), <span class="at">text.size =</span> .<span class="dv">5</span>) </span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+</div>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 49%">
+</colgroup>
+<tbody>
+<tr class="odd">
+<td style="text-align: center;"><img src="https://raw.githubusercontent.com/seamusrobertmurphy/forest-fire-risk-cffdrs/main/assets/PNG/temp.png" class="img-fluid" width="345"></td>
+<td style="text-align: center;"><img src="https://raw.githubusercontent.com/seamusrobertmurphy/forest-fire-risk-cffdrs/main/assets/PNG/rh.png" class="img-fluid" width="345"></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;"><img src="https://raw.githubusercontent.com/seamusrobertmurphy/forest-fire-risk-cffdrs/main/assets/PNG/prec.png" class="img-fluid" width="345"></td>
+<td style="text-align: center;"><img src="https://raw.githubusercontent.com/seamusrobertmurphy/forest-fire-risk-cffdrs/main/assets/PNG/ws.png" class="img-fluid" width="345"></td>
+</tr>
+</tbody>
+</table>
+</section>
+</section>
+<section id="results" class="level2">
+<h2 class="anchored" data-anchor-id="results">3. Results</h2>
+<section id="derive-fuel-type-maps" class="level4">
+<h4 class="anchored" data-anchor-id="derive-fuel-type-maps">Derive Fuel Type Maps</h4>
+<p>The Fire Behavior Prediction (FBP) system relies on a detailed and accurate classification of fuel types. This section demonstrates development of fuel maps from the publicly available BC Vegetation Resource Inventory (VRI) dataset downloaded from <a href="https://catalogue.data.gov.bc.ca/dataset/vri-2024-forest-vegetation-composite-polygons/resource/85724845-3973-4a26-b715-100306768bbc">BC Data Catalog</a>.</p>
+<p>To ensure our inputs are correctly formatted for the <code>cffdrs</code> package, we reviewed the included example datasets, <code>test_fwi</code> and <code>test_fbp</code>, which serve as templates guiding input requirements and structure, as documented in the VRI data dictionary <a href="https://www2.gov.bc.ca/assets/gov/farming-natural-resources-and-industry/forestry/stewardship/forest-analysis-inventory/data-management/standards/vegcomp_poly_rank1_data_dictionaryv5_2019.pdf">here</a>.</p>
+<p>Following the workflow of Wotton and Beverly’s stand-adjusted fine-fuel moisture model <span class="citation" data-cites="wotton2007stand">(<a href="#ref-wotton2007stand" role="doc-biblioref">Wotton and Beverly 2007</a>)</span> and more recent methodologies <span class="citation" data-cites="perrakis2018british">(<a href="#ref-perrakis2018british" role="doc-biblioref">D. D. Perrakis, Eade, and Hicks 2018</a>)</span>, we classified the VRI attributes into distinct fuel categories. This process extracted predictor variables, such as stand type and density, and applied a filtering process to classify fuel categories that are consistent with the FBP system. The resulting classified vector layers serve as the foundational fuel maps for all subsequent fire behavior predictions.</p>
+<div class="cell">
+<div class="sourceCode cell-code" id="cb5"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Download</span></span>
+<span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a><span class="fu">download.file</span>(<span class="at">destfile =</span> <span class="st">"./assets/VRI/vri_2024.zip"</span>, <span class="at">mode =</span> <span class="st">"wb"</span>,</span>
+<span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a>  <span class="at">url =</span> <span class="st">"https://pub.data.gov.bc.ca/datasets/02dba161-fdb7-48ae-a4bb-bd6ef017c36d/current/VEG_COMP_POLY_AND_LAYER_2024.gdb.zip"</span>)</span>
+<span id="cb5-4"><a href="#cb5-4" aria-hidden="true" tabindex="-1"></a><span class="fu">unzip</span>(<span class="at">zipfile =</span> <span class="st">"./assets/VRI/vri_2024.zip"</span>,</span>
+<span id="cb5-5"><a href="#cb5-5" aria-hidden="true" tabindex="-1"></a>  <span class="at">exdir =</span> <span class="st">"./assets/VRI/"</span>)</span>
+<span id="cb5-6"><a href="#cb5-6" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb5-7"><a href="#cb5-7" aria-hidden="true" tabindex="-1"></a><span class="co"># Tidy &amp; save</span></span>
+<span id="cb5-8"><a href="#cb5-8" aria-hidden="true" tabindex="-1"></a>vri_2024  <span class="ot">=</span> sf<span class="sc">::</span><span class="fu">st_read</span>(<span class="st">"./assets/VRI/vri_2024.shp"</span>) <span class="sc">|&gt;</span> </span>
+<span id="cb5-9"><a href="#cb5-9" aria-hidden="true" tabindex="-1"></a>  sf<span class="sc">::</span><span class="fu">st_intersects</span>(sf<span class="sc">::</span><span class="fu">st_transform</span>(aoi, <span class="st">"EPSG:3005"</span>)) <span class="sc">|&gt;</span></span>
+<span id="cb5-10"><a href="#cb5-10" aria-hidden="true" tabindex="-1"></a>  sf<span class="sc">::</span><span class="fu">st_transform</span>(<span class="st">"EPSG:3857"</span>)</span>
+<span id="cb5-11"><a href="#cb5-11" aria-hidden="true" tabindex="-1"></a>sf<span class="sc">::</span><span class="fu">st_write</span>(vri_2024, <span class="st">".assets/VRI/vri_2024_3857.shp"</span>)</span>
+<span id="cb5-12"><a href="#cb5-12" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb5-13"><a href="#cb5-13" aria-hidden="true" tabindex="-1"></a><span class="co"># Input Requirements</span></span>
+<span id="cb5-14"><a href="#cb5-14" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(cffdrs)</span>
+<span id="cb5-15"><a href="#cb5-15" aria-hidden="true" tabindex="-1"></a><span class="fu">print</span>(<span class="fu">as_tibble</span>(test_fwi), <span class="at">n =</span> <span class="dv">10</span>)</span>
+<span id="cb5-16"><a href="#cb5-16" aria-hidden="true" tabindex="-1"></a><span class="fu">print</span>(<span class="fu">as_tibble</span>(test_fbp), <span class="at">n =</span> <span class="dv">10</span>)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+</div>
+<div class="cell">
+<div class="cell-output cell-output-stdout">
+<pre><code>NA # A tibble: 48 × 9
+NA     long   lat    yr   mon   day  temp    rh    ws  prec
+NA    &lt;int&gt; &lt;int&gt; &lt;int&gt; &lt;int&gt; &lt;int&gt; &lt;dbl&gt; &lt;int&gt; &lt;int&gt; &lt;dbl&gt;
+NA  1  -100    40  1985     4    13  17      42    25   0  
+NA  2  -100    40  1985     4    14  20      21    25   2.4
+NA  3  -100    40  1985     4    15   8.5    40    17   0  
+NA  4  -100    40  1985     4    16   6.5    25     6   0  
+NA  5  -100    40  1985     4    17  13      34    24   0  
+NA  6  -100    40  1985     4    18   6      40    22   0.4
+NA  7  -100    40  1985     4    19   5.5    52     6   0  
+NA  8  -100    40  1985     4    20   8.5    46    16   0  
+NA  9  -100    40  1985     4    21   9.5    54    20   0  
+NA 10  -100    40  1985     4    22   7      93    14   9  
+NA # ℹ 38 more rows</code></pre>
+</div>
+<div class="cell-output cell-output-stdout">
+<pre><code>NA # A tibble: 20 × 24
+NA       id FuelType   LAT  LONG   ELV  FFMC   BUI    WS    WD    GS    Dj    D0
+NA    &lt;int&gt; &lt;fct&gt;    &lt;int&gt; &lt;int&gt; &lt;int&gt; &lt;dbl&gt; &lt;int&gt; &lt;dbl&gt; &lt;int&gt; &lt;int&gt; &lt;int&gt; &lt;int&gt;
+NA  1     1 C-1         55   110    NA  90     130  20       0    15   182    NA
+NA  2     2 C2          50    90    NA  97     119  20.4     0    75   121    NA
+NA  3     3 C-3         55   110    NA  95      30  50       0     0   182    NA
+NA  4     4 C-4         55   105   200  85      82   0      NA    75   182    NA
+NA  5     5 c5          55   105    NA  88      56   3.4     0    23   152   145
+NA  6     6 C-6         55   105    NA  94      56  25       0    10   152   132
+NA  7     7 C-7         50   125    NA  88.8    15  22.1   270    15   152    NA
+NA  8     8 D-1         45   100    NA  98     100  50     270    35   152    NA
+NA  9     9 M-1         47    85    NA  90      40  15.5   180    25   182    NA
+NA 10    10 M-2         63   120   100  97     150  41     180    50   213    NA
+NA # ℹ 10 more rows
+NA # ℹ 12 more variables: hr &lt;dbl&gt;, PC &lt;int&gt;, PDF &lt;int&gt;, GFL &lt;dbl&gt;, cc &lt;int&gt;,
+NA #   theta &lt;int&gt;, Accel &lt;int&gt;, Aspect &lt;int&gt;, BUIEff &lt;int&gt;, CBH &lt;lgl&gt;, CFL &lt;lgl&gt;,
+NA #   ISI &lt;int&gt;</code></pre>
+</div>
+</div>
+<p>Wotton and Beverly’s model of stand-adjusted fine fuel moisture content requires five predictor variables <span class="citation" data-cites="wotton2007stand">(<a href="#ref-wotton2007stand" role="doc-biblioref">Wotton and Beverly 2007</a>)</span>. Two of these predictors were extracted from the the VRI dataset including stand type (<code>SPEC_CD_1</code>) and stand density (<code>LIVE_STEMS</code>). Rough scale criteria were used in a filtering process to classify fuel categories similar to those used in Wotton and Beverley’s model <span class="citation" data-cites="wotton2007stand">(<a href="#ref-wotton2007stand" role="doc-biblioref">Wotton and Beverly 2007</a>)</span> and more recent workflows<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a> <span class="citation" data-cites="perrakis2018british">(<a href="#ref-perrakis2018british" role="doc-biblioref">D. D. Perrakis, Eade, and Hicks 2018</a>)</span>.</p>
+<div class="cell">
+<div class="sourceCode cell-code" id="cb8"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a>vri <span class="ot">=</span> <span class="fu">st_read</span>(<span class="st">"./assets/VRI/vri_2022_3857.shp"</span>, <span class="at">quiet=</span>T) <span class="sc">|&gt;</span> </span>
+<span id="cb8-2"><a href="#cb8-2" aria-hidden="true" tabindex="-1"></a>  sf<span class="sc">::</span><span class="fu">st_make_valid</span>() <span class="sc">|&gt;</span></span>
+<span id="cb8-3"><a href="#cb8-3" aria-hidden="true" tabindex="-1"></a>  dplyr<span class="sc">::</span><span class="fu">select</span>(<span class="fu">c</span>(</span>
+<span id="cb8-4"><a href="#cb8-4" aria-hidden="true" tabindex="-1"></a>    <span class="st">"BCLCS_LEVE"</span>, </span>
+<span id="cb8-5"><a href="#cb8-5" aria-hidden="true" tabindex="-1"></a>    <span class="st">"BCLCS_LE_1"</span>, </span>
+<span id="cb8-6"><a href="#cb8-6" aria-hidden="true" tabindex="-1"></a>    <span class="st">"BCLCS_LE_2"</span>,</span>
+<span id="cb8-7"><a href="#cb8-7" aria-hidden="true" tabindex="-1"></a>    <span class="st">"BCLCS_LE_3"</span>,</span>
+<span id="cb8-8"><a href="#cb8-8" aria-hidden="true" tabindex="-1"></a>    <span class="st">"BCLCS_LE_4"</span>,</span>
+<span id="cb8-9"><a href="#cb8-9" aria-hidden="true" tabindex="-1"></a>    <span class="st">"SPECIES_CD"</span>, <span class="st">"SPECIES_PC"</span>, </span>
+<span id="cb8-10"><a href="#cb8-10" aria-hidden="true" tabindex="-1"></a>    <span class="st">"BEC_ZONE_C"</span>, </span>
+<span id="cb8-11"><a href="#cb8-11" aria-hidden="true" tabindex="-1"></a>    <span class="st">"VRI_LIVE_S"</span>))</span>
+<span id="cb8-12"><a href="#cb8-12" aria-hidden="true" tabindex="-1"></a>  </span>
+<span id="cb8-13"><a href="#cb8-13" aria-hidden="true" tabindex="-1"></a>wotton_fuel_class <span class="ot">=</span> vri <span class="sc">|&gt;</span></span>
+<span id="cb8-14"><a href="#cb8-14" aria-hidden="true" tabindex="-1"></a>  <span class="fu">mutate</span>(<span class="at">fuel_type =</span> <span class="fu">case_when</span>((BCLCS_LEVE <span class="sc">!=</span> <span class="st">"V"</span>) <span class="sc">~</span> <span class="dv">0</span>,</span>
+<span id="cb8-15"><a href="#cb8-15" aria-hidden="true" tabindex="-1"></a>  (BCLCS_LEVE <span class="sc">==</span> <span class="st">"V"</span> <span class="sc">&amp;</span> BCLCS_LE_3 <span class="sc">==</span> <span class="st">"TB"</span>) <span class="sc">~</span> <span class="dv">1</span>, </span>
+<span id="cb8-16"><a href="#cb8-16" aria-hidden="true" tabindex="-1"></a>  (BCLCS_LEVE <span class="sc">==</span> <span class="st">"V"</span> <span class="sc">&amp;</span> SPECIES_CD <span class="sc">==</span> <span class="st">"FD"</span> <span class="sc">|</span> SPECIES_CD <span class="sc">==</span> <span class="st">"FDC"</span> <span class="sc">|</span> SPECIES_CD <span class="sc">==</span> <span class="st">"FDI"</span>) <span class="sc">~</span> <span class="dv">2</span>,</span>
+<span id="cb8-17"><a href="#cb8-17" aria-hidden="true" tabindex="-1"></a>  (BCLCS_LEVE <span class="sc">==</span> <span class="st">"V"</span> <span class="sc">&amp;</span> SPECIES_PC <span class="sc">&lt;=</span> <span class="dv">80</span>) <span class="sc">~</span> <span class="dv">3</span>,</span>
+<span id="cb8-18"><a href="#cb8-18" aria-hidden="true" tabindex="-1"></a>  (BCLCS_LEVE <span class="sc">==</span> <span class="st">"V"</span> <span class="sc">&amp;</span> SPECIES_CD <span class="sc">==</span> <span class="st">"PA"</span> <span class="sc">|</span> SPECIES_CD <span class="sc">==</span> <span class="st">"PL"</span> <span class="sc">|</span> SPECIES_CD <span class="sc">==</span> <span class="st">"PLC"</span> <span class="sc">|</span> SPECIES_CD <span class="sc">==</span> <span class="st">"PY"</span>) <span class="sc">~</span> <span class="dv">4</span>,</span>
+<span id="cb8-19"><a href="#cb8-19" aria-hidden="true" tabindex="-1"></a>  (BCLCS_LEVE <span class="sc">==</span> <span class="st">"V"</span> <span class="sc">&amp;</span> BCLCS_LE_4 <span class="sc">==</span><span class="st">"SP"</span> <span class="sc">|</span> SPECIES_CD <span class="sc">==</span> <span class="st">"SB"</span> <span class="sc">|</span> SPECIES_CD <span class="sc">==</span> <span class="st">"SX"</span> <span class="sc">|</span> </span>
+<span id="cb8-20"><a href="#cb8-20" aria-hidden="true" tabindex="-1"></a>      SPECIES_CD <span class="sc">==</span> <span class="st">"SW"</span> <span class="sc">|</span> SPECIES_CD <span class="sc">==</span> <span class="st">"S"</span> <span class="sc">|</span> BEC_ZONE_C <span class="sc">==</span> <span class="st">"BWBS"</span> <span class="sc">|</span> BEC_ZONE_C <span class="sc">==</span> <span class="st">"SWB"</span>) <span class="sc">~</span> <span class="dv">5</span>, <span class="cn">TRUE</span> <span class="sc">~</span> <span class="dv">0</span>))</span>
+<span id="cb8-21"><a href="#cb8-21" aria-hidden="true" tabindex="-1"></a>Wotton_fuel_N  <span class="ot">=</span> dplyr<span class="sc">::</span><span class="fu">filter</span>(vri, BCLCS_LEVE <span class="sc">==</span><span class="st">"N"</span>)</span>
+<span id="cb8-22"><a href="#cb8-22" aria-hidden="true" tabindex="-1"></a>Wotton_fuel_HW <span class="ot">=</span> dplyr<span class="sc">::</span><span class="fu">filter</span>(vri, BCLCS_LE_3<span class="sc">==</span><span class="st">"TB"</span>)</span>
+<span id="cb8-23"><a href="#cb8-23" aria-hidden="true" tabindex="-1"></a>Wotton_fuel_Df <span class="ot">=</span> dplyr<span class="sc">::</span><span class="fu">filter</span>(vri, BCLCS_LEVE <span class="sc">==</span> <span class="st">"V"</span> <span class="sc">&amp;</span> SPECIES_CD <span class="sc">==</span> <span class="st">"FD"</span> <span class="sc">|</span> SPECIES_CD <span class="sc">==</span> <span class="st">"FDC"</span> <span class="sc">|</span> SPECIES_CD <span class="sc">==</span> <span class="st">"FDI"</span>)</span>
+<span id="cb8-24"><a href="#cb8-24" aria-hidden="true" tabindex="-1"></a>Wotton_fuel_MW <span class="ot">=</span> dplyr<span class="sc">::</span><span class="fu">filter</span>(vri, BCLCS_LEVE <span class="sc">==</span> <span class="st">"V"</span> <span class="sc">&amp;</span> SPECIES_PC <span class="sc">&lt;=</span> <span class="dv">80</span>)</span>
+<span id="cb8-25"><a href="#cb8-25" aria-hidden="true" tabindex="-1"></a>Wotton_fuel_PI <span class="ot">=</span> dplyr<span class="sc">::</span><span class="fu">filter</span>(vri, BCLCS_LEVE <span class="sc">==</span> <span class="st">"V"</span> <span class="sc">&amp;</span> SPECIES_CD <span class="sc">==</span> <span class="st">"PA"</span> <span class="sc">|</span> SPECIES_CD <span class="sc">==</span> <span class="st">"PL"</span> <span class="sc">|</span> SPECIES_CD <span class="sc">==</span> <span class="st">"PLC"</span> <span class="sc">|</span> SPECIES_CD <span class="sc">==</span> <span class="st">"PY"</span>)</span>
+<span id="cb8-26"><a href="#cb8-26" aria-hidden="true" tabindex="-1"></a>Wotton_fuel_SP <span class="ot">=</span> dplyr<span class="sc">::</span><span class="fu">filter</span>(vri, BCLCS_LEVE <span class="sc">==</span> <span class="st">"V"</span> <span class="sc">&amp;</span> BCLCS_LE_4 <span class="sc">==</span><span class="st">"SP"</span> <span class="sc">|</span> SPECIES_CD <span class="sc">==</span> <span class="st">"SB"</span> <span class="sc">|</span> </span>
+<span id="cb8-27"><a href="#cb8-27" aria-hidden="true" tabindex="-1"></a>    SPECIES_CD <span class="sc">==</span> <span class="st">"SX"</span> <span class="sc">|</span> SPECIES_CD <span class="sc">==</span> <span class="st">"SW"</span> <span class="sc">|</span> SPECIES_CD <span class="sc">==</span> <span class="st">"S"</span> <span class="sc">|</span> BEC_ZONE_C <span class="sc">==</span> <span class="st">"BWBS"</span> <span class="sc">|</span> BEC_ZONE_C <span class="sc">==</span> <span class="st">"SWB"</span>)</span>
+<span id="cb8-28"><a href="#cb8-28" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb8-29"><a href="#cb8-29" aria-hidden="true" tabindex="-1"></a>density <span class="ot">=</span> vri[<span class="st">"VRI_LIVE_S"</span>] <span class="sc">|&gt;</span> dplyr<span class="sc">::</span><span class="fu">mutate</span>(<span class="at">VRI_LIVE_S =</span> <span class="fu">as.numeric</span>(VRI_LIVE_S))</span>
+<span id="cb8-30"><a href="#cb8-30" aria-hidden="true" tabindex="-1"></a>density <span class="ot">=</span> <span class="fu">rename</span>(density, <span class="at">density =</span> VRI_LIVE_S)</span>
+<span id="cb8-31"><a href="#cb8-31" aria-hidden="true" tabindex="-1"></a>sf<span class="sc">::</span><span class="fu">st_write</span>(density, <span class="st">"./assets/VRI/density.shp"</span>)</span>
+<span id="cb8-32"><a href="#cb8-32" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb8-33"><a href="#cb8-33" aria-hidden="true" tabindex="-1"></a>tmap<span class="sc">::</span><span class="fu">tm_shape</span>(density) <span class="sc">+</span> <span class="fu">tm_polygons</span>(<span class="at">fill =</span> <span class="st">"density"</span>, </span>
+<span id="cb8-34"><a href="#cb8-34" aria-hidden="true" tabindex="-1"></a>  <span class="at">fill.scale =</span> <span class="fu">tm_scale_continuous</span>(<span class="at">values =</span> <span class="st">"viridis"</span>), <span class="at">lwd=</span><span class="dv">0</span>, </span>
+<span id="cb8-35"><a href="#cb8-35" aria-hidden="true" tabindex="-1"></a>  <span class="fu">tm_title</span>(<span class="st">"Live Tree Density (Stems/ha"</span>))</span>
+<span id="cb8-36"><a href="#cb8-36" aria-hidden="true" tabindex="-1"></a>tmap<span class="sc">::</span><span class="fu">tm_shape</span>(Wotton_fuel_N) <span class="sc">+</span> <span class="fu">tm_polygons</span>(<span class="at">fill =</span> <span class="st">"brown"</span>, <span class="at">lwd=</span><span class="dv">0</span>)</span>
+<span id="cb8-37"><a href="#cb8-37" aria-hidden="true" tabindex="-1"></a>tmap<span class="sc">::</span><span class="fu">tm_shape</span>(Wotton_fuel_PI) <span class="sc">+</span> <span class="fu">tm_polygons</span>(<span class="at">fill =</span> <span class="st">"yellow"</span>, <span class="at">lwd=</span><span class="dv">0</span>)</span>
+<span id="cb8-38"><a href="#cb8-38" aria-hidden="true" tabindex="-1"></a>tmap<span class="sc">::</span><span class="fu">tm_shape</span>(Wotton_fuel_HW) <span class="sc">+</span> <span class="fu">tm_polygons</span>(<span class="at">fill =</span> <span class="st">"green"</span>, <span class="at">lwd=</span><span class="dv">0</span>)</span>
+<span id="cb8-39"><a href="#cb8-39" aria-hidden="true" tabindex="-1"></a>tmap<span class="sc">::</span><span class="fu">tm_shape</span>(Wotton_fuel_Df) <span class="sc">+</span> <span class="fu">tm_polygons</span>(<span class="at">fill =</span> <span class="st">"purple"</span>, <span class="at">lwd=</span><span class="dv">0</span>)</span>
+<span id="cb8-40"><a href="#cb8-40" aria-hidden="true" tabindex="-1"></a>tmap<span class="sc">::</span><span class="fu">tm_shape</span>(Wotton_fuel_MW) <span class="sc">+</span> <span class="fu">tm_polygons</span>(<span class="at">fill =</span> <span class="st">"blue"</span>, <span class="at">lwd=</span><span class="dv">0</span>)</span>
+<span id="cb8-41"><a href="#cb8-41" aria-hidden="true" tabindex="-1"></a>tmap<span class="sc">::</span><span class="fu">tm_shape</span>(Wotton_fuel_SP) <span class="sc">+</span> <span class="fu">tm_polygons</span>(<span class="at">fill =</span> <span class="st">"darkgreen"</span>, <span class="at">lwd=</span><span class="dv">0</span>)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+</div>
+<div class="cell quarto-layout-panel" data-layout-ncol="2">
+
+</div>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<tbody>
+<tr class="odd">
+<td style="text-align: center;"><img src="https://raw.githubusercontent.com/seamusrobertmurphy/forest-fire-risk-cffdrs/main/assets/PNG/wooton-fuel-n.png" class="img-fluid" width="345"></td>
+<td style="text-align: center;"><img src="https://raw.githubusercontent.com/seamusrobertmurphy/forest-fire-risk-cffdrs/main/assets/PNG/wotton-fuel-pi.png" class="img-fluid" width="345"></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;"><img src="https://raw.githubusercontent.com/seamusrobertmurphy/forest-fire-risk-cffdrs/main/assets/PNG/wotton-fuel-hw.png" class="img-fluid" width="345"></td>
+<td style="text-align: center;"><img src="https://raw.githubusercontent.com/seamusrobertmurphy/forest-fire-risk-cffdrs/main/assets/PNG/wotton-fuel-df.png" class="img-fluid" width="346"></td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;"><img src="https://raw.githubusercontent.com/seamusrobertmurphy/forest-fire-risk-cffdrs/main/assets/PNG/wotton-fuel-mw.png" class="img-fluid" width="345"></td>
+<td style="text-align: center;"><img src="https://raw.githubusercontent.com/seamusrobertmurphy/forest-fire-risk-cffdrs/main/assets/PNG/wotton-fuel-sp.png" class="img-fluid" width="345"></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="derive-fire-weather-maps" class="level4">
+<h4 class="anchored" data-anchor-id="derive-fire-weather-maps">Derive Fire Weather Maps</h4>
+<p>A raster stack of interpolated climate covariates was fitted to the <code>fwiRaster</code> function with <code>out="all"</code> operator. This produced raster results for Initial Spread Index (<code>isi</code>), and Build-up Index (<code>bui</code>) and other indices required in FBP calculations. This is as far as we could get and could only generate these CFFDRS outputs for generic landcover rasters; these scores need to be tuned for each fuel type area.</p>
+<div class="cell">
+<div class="sourceCode cell-code" id="cb9"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a>temp   <span class="ot">=</span> terra<span class="sc">::</span><span class="fu">rast</span>(<span class="st">"./assets/TIF/temp.tif"</span>)[[<span class="dv">1</span>]]</span>
+<span id="cb9-2"><a href="#cb9-2" aria-hidden="true" tabindex="-1"></a>rh     <span class="ot">=</span> terra<span class="sc">::</span><span class="fu">rast</span>(<span class="st">"./assets/TIF/rh.tif"</span>)[[<span class="dv">1</span>]]</span>
+<span id="cb9-3"><a href="#cb9-3" aria-hidden="true" tabindex="-1"></a>prec   <span class="ot">=</span> terra<span class="sc">::</span><span class="fu">rast</span>(<span class="st">"./assets/TIF/prec.tif"</span>)[[<span class="dv">1</span>]]</span>
+<span id="cb9-4"><a href="#cb9-4" aria-hidden="true" tabindex="-1"></a>ws     <span class="ot">=</span> terra<span class="sc">::</span><span class="fu">rast</span>(<span class="st">"./assets/TIF/ws.tif"</span>)[[<span class="dv">1</span>]]</span>
+<span id="cb9-5"><a href="#cb9-5" aria-hidden="true" tabindex="-1"></a><span class="fu">names</span>(temp)   <span class="ot">=</span> <span class="st">'temp'</span></span>
+<span id="cb9-6"><a href="#cb9-6" aria-hidden="true" tabindex="-1"></a><span class="fu">names</span>(rh)     <span class="ot">=</span> <span class="st">'rh'</span></span>
+<span id="cb9-7"><a href="#cb9-7" aria-hidden="true" tabindex="-1"></a><span class="fu">names</span>(ws)     <span class="ot">=</span> <span class="st">'ws'</span></span>
+<span id="cb9-8"><a href="#cb9-8" aria-hidden="true" tabindex="-1"></a><span class="fu">names</span>(prec)   <span class="ot">=</span> <span class="st">'prec'</span></span>
+<span id="cb9-9"><a href="#cb9-9" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb9-10"><a href="#cb9-10" aria-hidden="true" tabindex="-1"></a><span class="co"># Correct ordering is necessary</span></span>
+<span id="cb9-11"><a href="#cb9-11" aria-hidden="true" tabindex="-1"></a>stack <span class="ot">=</span> <span class="fu">c</span>(temp, rh, ws, prec)</span>
+<span id="cb9-12"><a href="#cb9-12" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb9-13"><a href="#cb9-13" aria-hidden="true" tabindex="-1"></a><span class="co"># Derive CFFDRS predictions</span></span>
+<span id="cb9-14"><a href="#cb9-14" aria-hidden="true" tabindex="-1"></a>fwi_outputs <span class="ot">=</span> cffdrs<span class="sc">::</span><span class="fu">fwiRaster</span>(stack, <span class="at">out =</span> <span class="st">"all"</span>)</span>
+<span id="cb9-15"><a href="#cb9-15" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb9-16"><a href="#cb9-16" aria-hidden="true" tabindex="-1"></a><span class="co"># Save as raster brick</span></span>
+<span id="cb9-17"><a href="#cb9-17" aria-hidden="true" tabindex="-1"></a>terra<span class="sc">::</span><span class="fu">writeRaster</span>(fwi_outputs, <span class="st">"./assets/TIF/fwi_outputs.tif"</span>, <span class="at">overwrite=</span>T)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+</div>
+<div class="sourceCode cell-code" id="cb10"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Sanity check:</span></span>
+<span id="cb10-2"><a href="#cb10-2" aria-hidden="true" tabindex="-1"></a><span class="co">#names(fwi_outputs) # =&gt; "TEMP" "RH"   "WS"   "PREC"  </span></span>
+<span id="cb10-3"><a href="#cb10-3" aria-hidden="true" tabindex="-1"></a><span class="co">#"FFMC" "DMC"  "DC"   "ISI"  "BUI"  "FWI"  "DSR" </span></span>
+<span id="cb10-4"><a href="#cb10-4" aria-hidden="true" tabindex="-1"></a>stems <span class="ot">=</span> sf<span class="sc">::</span><span class="fu">st_read</span>(<span class="st">"./assets/VRI/density.shp"</span>, <span class="at">quiet=</span>T)</span>
+<span id="cb10-5"><a href="#cb10-5" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb10-6"><a href="#cb10-6" aria-hidden="true" tabindex="-1"></a>tmap<span class="sc">::</span><span class="fu">tmap_mode</span>(<span class="st">"plot"</span>)</span>
+<span id="cb10-7"><a href="#cb10-7" aria-hidden="true" tabindex="-1"></a>tmap<span class="sc">::</span><span class="fu">tm_shape</span>(fwi_outputs[[<span class="st">"FFMC"</span>]]) <span class="sc">+</span> <span class="fu">tm_raster</span>(<span class="at">style=</span><span class="st">"cont"</span>, <span class="at">palette=</span><span class="st">"inferno"</span>) <span class="sc">+</span> </span>
+<span id="cb10-8"><a href="#cb10-8" aria-hidden="true" tabindex="-1"></a>  tmap<span class="sc">::</span><span class="fu">tm_title</span>(<span class="st">"Fine Fuel Moisture Code"</span>) <span class="sc">+</span></span>
+<span id="cb10-9"><a href="#cb10-9" aria-hidden="true" tabindex="-1"></a>  tmap<span class="sc">::</span><span class="fu">tm_graticules</span>(<span class="at">lines=</span>T,<span class="at">labels.rot=</span><span class="fu">c</span>(<span class="dv">0</span>,<span class="dv">90</span>),<span class="at">lwd=</span><span class="fl">0.2</span>) <span class="sc">+</span></span>
+<span id="cb10-10"><a href="#cb10-10" aria-hidden="true" tabindex="-1"></a>  tmap<span class="sc">::</span><span class="fu">tm_scale_bar</span>(<span class="fu">c</span>(<span class="dv">0</span>, <span class="dv">10</span>, <span class="dv">20</span>, <span class="dv">40</span>), <span class="at">position =</span> <span class="fu">c</span>(<span class="st">"RIGHT"</span>, <span class="st">"BOTTOM"</span>), <span class="at">text.size =</span> .<span class="dv">5</span>)</span>
+<span id="cb10-11"><a href="#cb10-11" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb10-12"><a href="#cb10-12" aria-hidden="true" tabindex="-1"></a>tmap<span class="sc">::</span><span class="fu">tm_shape</span>(fwi_outputs[[<span class="st">"DMC"</span>]]) <span class="sc">+</span> <span class="fu">tm_raster</span>(<span class="at">style=</span><span class="st">"cont"</span>, <span class="at">palette=</span><span class="st">"inferno"</span>) <span class="sc">+</span> </span>
+<span id="cb10-13"><a href="#cb10-13" aria-hidden="true" tabindex="-1"></a>  tmap<span class="sc">::</span><span class="fu">tm_title</span>(<span class="st">"Duff Moisture Code"</span>) <span class="sc">+</span></span>
+<span id="cb10-14"><a href="#cb10-14" aria-hidden="true" tabindex="-1"></a>  tmap<span class="sc">::</span><span class="fu">tm_graticules</span>(<span class="at">lines=</span>T,<span class="at">labels.rot=</span><span class="fu">c</span>(<span class="dv">0</span>,<span class="dv">90</span>),<span class="at">lwd=</span><span class="fl">0.2</span>) <span class="sc">+</span></span>
+<span id="cb10-15"><a href="#cb10-15" aria-hidden="true" tabindex="-1"></a>  tmap<span class="sc">::</span><span class="fu">tm_scale_bar</span>(<span class="fu">c</span>(<span class="dv">0</span>, <span class="dv">10</span>, <span class="dv">20</span>, <span class="dv">40</span>), <span class="at">position =</span> <span class="fu">c</span>(<span class="st">"RIGHT"</span>, <span class="st">"BOTTOM"</span>), <span class="at">text.size =</span> .<span class="dv">5</span>)</span>
+<span id="cb10-16"><a href="#cb10-16" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb10-17"><a href="#cb10-17" aria-hidden="true" tabindex="-1"></a>tmap<span class="sc">::</span><span class="fu">tm_shape</span>(fwi_outputs[[<span class="st">"DC"</span>]]) <span class="sc">+</span> <span class="fu">tm_raster</span>(<span class="at">style=</span><span class="st">"cont"</span>, <span class="at">palette=</span><span class="st">"inferno"</span>) <span class="sc">+</span> </span>
+<span id="cb10-18"><a href="#cb10-18" aria-hidden="true" tabindex="-1"></a>  tmap<span class="sc">::</span><span class="fu">tm_title</span>(<span class="st">"Drought Code"</span>) <span class="sc">+</span></span>
+<span id="cb10-19"><a href="#cb10-19" aria-hidden="true" tabindex="-1"></a>  tmap<span class="sc">::</span><span class="fu">tm_graticules</span>(<span class="at">lines=</span>T,<span class="at">labels.rot=</span><span class="fu">c</span>(<span class="dv">0</span>,<span class="dv">90</span>),<span class="at">lwd=</span><span class="fl">0.2</span>) <span class="sc">+</span></span>
+<span id="cb10-20"><a href="#cb10-20" aria-hidden="true" tabindex="-1"></a>  tmap<span class="sc">::</span><span class="fu">tm_scale_bar</span>(<span class="fu">c</span>(<span class="dv">0</span>, <span class="dv">10</span>, <span class="dv">20</span>, <span class="dv">40</span>), <span class="at">position =</span> <span class="fu">c</span>(<span class="st">"RIGHT"</span>, <span class="st">"BOTTOM"</span>), <span class="at">text.size =</span> .<span class="dv">5</span>)</span>
+<span id="cb10-21"><a href="#cb10-21" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb10-22"><a href="#cb10-22" aria-hidden="true" tabindex="-1"></a>tmap<span class="sc">::</span><span class="fu">tm_shape</span>(fwi_outputs[[<span class="st">"ISI"</span>]]) <span class="sc">+</span> <span class="fu">tm_raster</span>(<span class="at">style=</span><span class="st">"cont"</span>, <span class="at">palette=</span><span class="st">"inferno"</span>) <span class="sc">+</span> </span>
+<span id="cb10-23"><a href="#cb10-23" aria-hidden="true" tabindex="-1"></a>  tmap<span class="sc">::</span><span class="fu">tm_title</span>(<span class="st">"Initial Spread Index"</span>) <span class="sc">+</span></span>
+<span id="cb10-24"><a href="#cb10-24" aria-hidden="true" tabindex="-1"></a>  tmap<span class="sc">::</span><span class="fu">tm_graticules</span>(<span class="at">lines=</span>T,<span class="at">labels.rot=</span><span class="fu">c</span>(<span class="dv">0</span>,<span class="dv">90</span>),<span class="at">lwd=</span><span class="fl">0.2</span>) <span class="sc">+</span></span>
+<span id="cb10-25"><a href="#cb10-25" aria-hidden="true" tabindex="-1"></a>  tmap<span class="sc">::</span><span class="fu">tm_scale_bar</span>(<span class="fu">c</span>(<span class="dv">0</span>, <span class="dv">10</span>, <span class="dv">20</span>, <span class="dv">40</span>), <span class="at">position =</span> <span class="fu">c</span>(<span class="st">"RIGHT"</span>, <span class="st">"BOTTOM"</span>), <span class="at">text.size =</span> .<span class="dv">5</span>)</span>
+<span id="cb10-26"><a href="#cb10-26" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb10-27"><a href="#cb10-27" aria-hidden="true" tabindex="-1"></a>tmap<span class="sc">::</span><span class="fu">tm_shape</span>(fwi_outputs[[<span class="st">"BUI"</span>]]) <span class="sc">+</span> <span class="fu">tm_raster</span>(<span class="at">style=</span><span class="st">"cont"</span>, <span class="at">palette=</span><span class="st">"inferno"</span>) <span class="sc">+</span> </span>
+<span id="cb10-28"><a href="#cb10-28" aria-hidden="true" tabindex="-1"></a>  tmap<span class="sc">::</span><span class="fu">tm_title</span>(<span class="st">"Buildup Index"</span>) <span class="sc">+</span></span>
+<span id="cb10-29"><a href="#cb10-29" aria-hidden="true" tabindex="-1"></a>  tmap<span class="sc">::</span><span class="fu">tm_graticules</span>(<span class="at">lines=</span>T,<span class="at">labels.rot=</span><span class="fu">c</span>(<span class="dv">0</span>,<span class="dv">90</span>),<span class="at">lwd=</span><span class="fl">0.2</span>) <span class="sc">+</span></span>
+<span id="cb10-30"><a href="#cb10-30" aria-hidden="true" tabindex="-1"></a>  tmap<span class="sc">::</span><span class="fu">tm_scale_bar</span>(<span class="fu">c</span>(<span class="dv">0</span>, <span class="dv">10</span>, <span class="dv">20</span>, <span class="dv">40</span>), <span class="at">position =</span> <span class="fu">c</span>(<span class="st">"RIGHT"</span>, <span class="st">"BOTTOM"</span>), <span class="at">text.size =</span> .<span class="dv">5</span>)</span>
+<span id="cb10-31"><a href="#cb10-31" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb10-32"><a href="#cb10-32" aria-hidden="true" tabindex="-1"></a>tmap<span class="sc">::</span><span class="fu">tm_shape</span>(fwi_outputs[[<span class="st">"FWI"</span>]]) <span class="sc">+</span> <span class="fu">tm_raster</span>(<span class="at">style=</span><span class="st">"cont"</span>, <span class="at">palette=</span><span class="st">"inferno"</span>) <span class="sc">+</span> </span>
+<span id="cb10-33"><a href="#cb10-33" aria-hidden="true" tabindex="-1"></a>  tmap<span class="sc">::</span><span class="fu">tm_title</span>(<span class="st">"Fire Weather Index"</span>) <span class="sc">+</span></span>
+<span id="cb10-34"><a href="#cb10-34" aria-hidden="true" tabindex="-1"></a>  tmap<span class="sc">::</span><span class="fu">tm_graticules</span>(<span class="at">lines=</span>T,<span class="at">labels.rot=</span><span class="fu">c</span>(<span class="dv">0</span>,<span class="dv">90</span>),<span class="at">lwd=</span><span class="fl">0.2</span>) <span class="sc">+</span></span>
+<span id="cb10-35"><a href="#cb10-35" aria-hidden="true" tabindex="-1"></a>  tmap<span class="sc">::</span><span class="fu">tm_scale_bar</span>(<span class="fu">c</span>(<span class="dv">0</span>, <span class="dv">10</span>, <span class="dv">20</span>, <span class="dv">40</span>), <span class="at">position =</span> <span class="fu">c</span>(<span class="st">"RIGHT"</span>, <span class="st">"BOTTOM"</span>), <span class="at">text.size =</span> .<span class="dv">5</span>)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="cell quarto-layout-panel" data-layout-ncol="3">
+
+</div>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><img src="https://raw.githubusercontent.com/seamusrobertmurphy/forest-fire-risk-cffdrs/main/assets/PNG/ffmc.png" class="img-fluid" width="259"></td>
+<td><img src="https://raw.githubusercontent.com/seamusrobertmurphy/forest-fire-risk-cffdrs/main/assets/PNG/dmc.png" class="img-fluid" width="259"></td>
+<td><img src="assets/PNG/dc.png" class="img-fluid" width="259"></td>
+</tr>
+<tr class="even">
+<td><img src="https://raw.githubusercontent.com/seamusrobertmurphy/forest-fire-risk-cffdrs/main/assets/PNG/isi.png" class="img-fluid" width="259"></td>
+<td><img src="assets/PNG/bui.png" class="img-fluid" width="259"></td>
+<td><img src="https://raw.githubusercontent.com/seamusrobertmurphy/forest-fire-risk-cffdrs/main/assets/PNG/fwi.png" class="img-fluid" width="259"></td>
+</tr>
+</tbody>
+</table>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 58%">
+<col style="width: 41%">
+</colgroup>
+<tbody>
+<tr class="odd">
+<td style="text-align: center;"><div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="assets/PNG/dsr.png" class="img-fluid figure-img" width="322"></p>
+<figcaption>Daily Fire Severity</figcaption>
+</figure>
+</div>
+<p>Daily Fire Severity</p></td>
+<td style="text-align: center;"><img src="assets/PNG/stems.png" class="img-fluid" width="323"></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="derive-fire-prediction-maps" class="level4">
+<h4 class="anchored" data-anchor-id="derive-fire-prediction-maps">Derive Fire Prediction Maps</h4>
+</section>
+<section id="derive-fire-prediction-maps-1" class="level4">
+<h4 class="anchored" data-anchor-id="derive-fire-prediction-maps-1">Derive Fire Prediction Maps</h4>
+<p>With the necessary fire weather and fuel type data prepared, the final step involves applying a stand-adjusted fine-fuel moisture content model. The following values adopted from published study by Perrakis and others <span class="citation" data-cites="perrakis2014">(<a href="#ref-perrakis2014" role="doc-biblioref">D. D. B. Perrakis et al. 2014</a>)</span> looking effects of beetle-induced tree mortality on forest fuels and fire behaviour within pine stands the southern interior of British Columbia. The core&nbsp;<code>samc</code>&nbsp;function takes the weather-based&nbsp;<strong><code>FFMC</code></strong>&nbsp;and&nbsp;<strong><code>DMC</code></strong>&nbsp;indices and adjusts them according to previously derived stand-specific predictors, including stand type and density. This final calculation provides a critical link between general climate-driven fire danger ratings and localized fire behavior predictions that account for on-the-ground forest characteristics.</p>
+<div class="cell">
+<div class="sourceCode cell-code" id="cb11"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a><span class="co">#define mcF, mcD, ex.mod intermediate functions</span></span>
+<span id="cb11-2"><a href="#cb11-2" aria-hidden="true" tabindex="-1"></a>mcF    <span class="ot">=</span> <span class="cf">function</span>(ffmc){<span class="fl">147.2</span><span class="sc">*</span>(<span class="dv">101</span><span class="sc">-</span>ffmc)<span class="sc">/</span>(<span class="fl">59.5</span><span class="sc">+</span>ffmc)}</span>
+<span id="cb11-3"><a href="#cb11-3" aria-hidden="true" tabindex="-1"></a>mcD    <span class="ot">=</span> <span class="cf">function</span>(dmc) {<span class="dv">20</span><span class="sc">+</span><span class="fu">exp</span>(<span class="sc">-</span>(dmc<span class="fl">-244.72</span>)<span class="sc">/</span><span class="fl">43.43</span>)}</span>
+<span id="cb11-4"><a href="#cb11-4" aria-hidden="true" tabindex="-1"></a>ex.mod <span class="ot">=</span> <span class="cf">function</span>(s1, s2, s3, ffmc, dmc) {<span class="fu">exp</span>(s1<span class="sc">+</span>s2<span class="sc">*</span><span class="fu">log</span>(<span class="fu">mcF</span>(ffmc))<span class="sc">+</span>s3<span class="sc">*</span><span class="fu">mcD</span>(dmc))}</span>
+<span id="cb11-5"><a href="#cb11-5" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb11-6"><a href="#cb11-6" aria-hidden="true" tabindex="-1"></a><span class="co">#define stand-adjusted mc function to build FFMC, DMC, stand, density, season</span></span>
+<span id="cb11-7"><a href="#cb11-7" aria-hidden="true" tabindex="-1"></a>samc<span class="ot">&lt;-</span><span class="cf">function</span>(ffmc, dmc, stand, density, season) {</span>
+<span id="cb11-8"><a href="#cb11-8" aria-hidden="true" tabindex="-1"></a>  <span class="co">#Get coefficients</span></span>
+<span id="cb11-9"><a href="#cb11-9" aria-hidden="true" tabindex="-1"></a>  CoTr1 <span class="ot">&lt;-</span><span class="fu">c</span>(</span>
+<span id="cb11-10"><a href="#cb11-10" aria-hidden="true" tabindex="-1"></a>    <span class="fl">0.7299</span>,<span class="fl">0.0202</span>,<span class="fl">0.7977</span>,<span class="fl">0.8517</span>,<span class="fl">0.7391</span>,</span>
+<span id="cb11-11"><a href="#cb11-11" aria-hidden="true" tabindex="-1"></a>    <span class="fl">0.4387</span>,<span class="sc">-</span><span class="fl">0.271</span>,<span class="fl">0.5065</span>,<span class="fl">0.5605</span>,<span class="fl">0.4479</span>,</span>
+<span id="cb11-12"><a href="#cb11-12" aria-hidden="true" tabindex="-1"></a>    <span class="sc">-</span><span class="fl">0.2449</span>,<span class="sc">-</span><span class="fl">0.9546</span>,<span class="sc">-</span><span class="fl">0.1771</span>,<span class="sc">-</span><span class="fl">0.1231</span>,<span class="sc">-</span><span class="fl">0.2357</span>,</span>
+<span id="cb11-13"><a href="#cb11-13" aria-hidden="true" tabindex="-1"></a>    <span class="fl">0.1348</span>,<span class="sc">-</span><span class="fl">0.5749</span>,<span class="fl">0.2026</span>,<span class="fl">0.2566</span>,<span class="fl">0.144</span>,</span>
+<span id="cb11-14"><a href="#cb11-14" aria-hidden="true" tabindex="-1"></a>    <span class="sc">-</span><span class="fl">0.1564</span>,<span class="sc">-</span><span class="fl">0.8661</span>,<span class="sc">-</span><span class="fl">0.0886</span>,<span class="sc">-</span><span class="fl">0.0346</span>,<span class="sc">-</span><span class="fl">0.1472</span>,</span>
+<span id="cb11-15"><a href="#cb11-15" aria-hidden="true" tabindex="-1"></a>    <span class="sc">-</span><span class="fl">0.84</span>,<span class="sc">-</span><span class="fl">1.5497</span>,<span class="sc">-</span><span class="fl">0.7722</span>,<span class="sc">-</span><span class="fl">0.7182</span>,<span class="sc">-</span><span class="fl">0.8308</span>,</span>
+<span id="cb11-16"><a href="#cb11-16" aria-hidden="true" tabindex="-1"></a>    <span class="fl">0.1601</span>,<span class="sc">-</span><span class="fl">0.55</span>,<span class="fl">0.2279</span>,<span class="fl">0.2819</span>,<span class="fl">0.1693</span>,</span>
+<span id="cb11-17"><a href="#cb11-17" aria-hidden="true" tabindex="-1"></a>    <span class="sc">-</span><span class="fl">0.1311</span>,<span class="sc">-</span><span class="fl">0.8408</span>,<span class="sc">-</span><span class="fl">0.0633</span>,<span class="sc">-</span><span class="fl">0.0093</span>,<span class="sc">-</span><span class="fl">0.1219</span>,</span>
+<span id="cb11-18"><a href="#cb11-18" aria-hidden="true" tabindex="-1"></a>    <span class="sc">-</span><span class="fl">0.8147</span>,<span class="sc">-</span><span class="fl">1.5244</span>,<span class="sc">-</span><span class="fl">0.7469</span>,<span class="sc">-</span><span class="fl">0.6929</span>,<span class="sc">-</span><span class="fl">0.8055</span>)</span>
+<span id="cb11-19"><a href="#cb11-19" aria-hidden="true" tabindex="-1"></a>  CoTr2 <span class="ot">&lt;-</span> <span class="fu">c</span>(</span>
+<span id="cb11-20"><a href="#cb11-20" aria-hidden="true" tabindex="-1"></a>    <span class="fl">0.5221</span>,<span class="fl">0.6264</span>,<span class="fl">0.5042</span>,<span class="fl">0.3709</span>,<span class="fl">0.4285</span>,</span>
+<span id="cb11-21"><a href="#cb11-21" aria-hidden="true" tabindex="-1"></a>    <span class="fl">0.7133</span>,<span class="fl">0.8176</span>,<span class="fl">0.6954</span>,<span class="fl">0.5621</span>,<span class="fl">0.6197</span>,</span>
+<span id="cb11-22"><a href="#cb11-22" aria-hidden="true" tabindex="-1"></a>    <span class="fl">1.0462</span>,<span class="fl">1.1505</span>,<span class="fl">1.0283</span>,<span class="fl">0.895</span>,<span class="fl">0.9526</span>,</span>
+<span id="cb11-23"><a href="#cb11-23" aria-hidden="true" tabindex="-1"></a>    <span class="fl">0.8691</span>,<span class="fl">0.9734</span>,<span class="fl">0.8512</span>,<span class="fl">0.7179</span>,<span class="fl">0.7755</span>,</span>
+<span id="cb11-24"><a href="#cb11-24" aria-hidden="true" tabindex="-1"></a>    <span class="fl">1.0603</span>,<span class="fl">1.1646</span>,<span class="fl">1.0424</span>,<span class="fl">0.9091</span>,<span class="fl">0.9667</span>,</span>
+<span id="cb11-25"><a href="#cb11-25" aria-hidden="true" tabindex="-1"></a>    <span class="fl">1.3932</span>,<span class="fl">1.4975</span>,<span class="fl">1.3753</span>,<span class="fl">1.242</span>,<span class="fl">1.2996</span>,</span>
+<span id="cb11-26"><a href="#cb11-26" aria-hidden="true" tabindex="-1"></a>    <span class="fl">0.9495</span>,<span class="fl">1.0538</span>,<span class="fl">0.9316</span>,<span class="fl">0.7983</span>,<span class="fl">0.8559</span>,</span>
+<span id="cb11-27"><a href="#cb11-27" aria-hidden="true" tabindex="-1"></a>    <span class="fl">1.1407</span>,<span class="fl">1.245</span>,<span class="fl">1.1228</span>,<span class="fl">0.9895</span>,<span class="fl">1.0471</span>,</span>
+<span id="cb11-28"><a href="#cb11-28" aria-hidden="true" tabindex="-1"></a>    <span class="fl">1.4736</span>,<span class="fl">1.5779</span>,<span class="fl">1.4557</span>,<span class="fl">1.3224</span>,<span class="fl">1.38</span>)</span>
+<span id="cb11-29"><a href="#cb11-29" aria-hidden="true" tabindex="-1"></a>  co3 <span class="ot">&lt;-</span> <span class="fl">0.002232</span></span>
+<span id="cb11-30"><a href="#cb11-30" aria-hidden="true" tabindex="-1"></a>  </span>
+<span id="cb11-31"><a href="#cb11-31" aria-hidden="true" tabindex="-1"></a>  <span class="co">#Create data frame for pulling coefs</span></span>
+<span id="cb11-32"><a href="#cb11-32" aria-hidden="true" tabindex="-1"></a>  AllCo <span class="ot">&lt;-</span><span class="fu">data.frame</span>(<span class="st">"co1"</span><span class="ot">=</span>CoTr1, <span class="st">"co2"</span><span class="ot">=</span>CoTr2)</span>
+<span id="cb11-33"><a href="#cb11-33" aria-hidden="true" tabindex="-1"></a>  </span>
+<span id="cb11-34"><a href="#cb11-34" aria-hidden="true" tabindex="-1"></a>  <span class="co">#Spring and Summer coefs for 'sprummer' model</span></span>
+<span id="cb11-35"><a href="#cb11-35" aria-hidden="true" tabindex="-1"></a>  co_sp <span class="ot">&lt;-</span> AllCo[<span class="dv">1</span><span class="sc">:</span><span class="dv">15</span>,]</span>
+<span id="cb11-36"><a href="#cb11-36" aria-hidden="true" tabindex="-1"></a>  co_su <span class="ot">&lt;-</span> AllCo[<span class="dv">16</span><span class="sc">:</span><span class="dv">30</span>,]</span>
+<span id="cb11-37"><a href="#cb11-37" aria-hidden="true" tabindex="-1"></a>  </span>
+<span id="cb11-38"><a href="#cb11-38" aria-hidden="true" tabindex="-1"></a>  </span>
+<span id="cb11-39"><a href="#cb11-39" aria-hidden="true" tabindex="-1"></a>  <span class="cf">if</span>(season<span class="sc">==</span><span class="fl">1.5</span>) {</span>
+<span id="cb11-40"><a href="#cb11-40" aria-hidden="true" tabindex="-1"></a>    <span class="co">#spring</span></span>
+<span id="cb11-41"><a href="#cb11-41" aria-hidden="true" tabindex="-1"></a>    c1.sprD<span class="ot">=</span>co_sp[(density<span class="sc">*</span><span class="dv">5-4</span>)<span class="sc">:</span>(density<span class="sc">*</span><span class="dv">5</span>), <span class="dv">1</span>]</span>
+<span id="cb11-42"><a href="#cb11-42" aria-hidden="true" tabindex="-1"></a>    c2.sprD<span class="ot">=</span>co_sp[(density<span class="sc">*</span><span class="dv">5-4</span>)<span class="sc">:</span>(density<span class="sc">*</span><span class="dv">5</span>), <span class="dv">2</span>]</span>
+<span id="cb11-43"><a href="#cb11-43" aria-hidden="true" tabindex="-1"></a>    c1<span class="ot">=</span>c1.sprD[stand]</span>
+<span id="cb11-44"><a href="#cb11-44" aria-hidden="true" tabindex="-1"></a>    c2<span class="ot">=</span>c2.sprD[stand]</span>
+<span id="cb11-45"><a href="#cb11-45" aria-hidden="true" tabindex="-1"></a>    mc.spr<span class="ot">=</span><span class="fu">ex.mod</span>(c1, c2, co3, ffmc, dmc)   </span>
+<span id="cb11-46"><a href="#cb11-46" aria-hidden="true" tabindex="-1"></a>    <span class="co">#summer </span></span>
+<span id="cb11-47"><a href="#cb11-47" aria-hidden="true" tabindex="-1"></a>    c1.sumD<span class="ot">=</span>co_su[(density<span class="sc">*</span><span class="dv">5-4</span>)<span class="sc">:</span>(density<span class="sc">*</span><span class="dv">5</span>), <span class="dv">1</span>]</span>
+<span id="cb11-48"><a href="#cb11-48" aria-hidden="true" tabindex="-1"></a>    c2.sumD<span class="ot">=</span>co_su[(density<span class="sc">*</span><span class="dv">5-4</span>)<span class="sc">:</span>(density<span class="sc">*</span><span class="dv">5</span>), <span class="dv">2</span>]</span>
+<span id="cb11-49"><a href="#cb11-49" aria-hidden="true" tabindex="-1"></a>    c3<span class="ot">=</span>c1.sumD[stand]</span>
+<span id="cb11-50"><a href="#cb11-50" aria-hidden="true" tabindex="-1"></a>    c4<span class="ot">=</span>c2.sumD[stand]</span>
+<span id="cb11-51"><a href="#cb11-51" aria-hidden="true" tabindex="-1"></a>    mc.sum<span class="ot">=</span><span class="fu">ex.mod</span>(c3, c4, co3, ffmc, dmc)  </span>
+<span id="cb11-52"><a href="#cb11-52" aria-hidden="true" tabindex="-1"></a>    </span>
+<span id="cb11-53"><a href="#cb11-53" aria-hidden="true" tabindex="-1"></a>    <span class="co">#final 'sprummer' mc calc</span></span>
+<span id="cb11-54"><a href="#cb11-54" aria-hidden="true" tabindex="-1"></a>    <span class="fu">return</span>(<span class="fu">mean</span>(<span class="fu">c</span>(mc.spr, mc.sum)))</span>
+<span id="cb11-55"><a href="#cb11-55" aria-hidden="true" tabindex="-1"></a>    </span>
+<span id="cb11-56"><a href="#cb11-56" aria-hidden="true" tabindex="-1"></a>    <span class="co">#for all others - spring, summer or fall</span></span>
+<span id="cb11-57"><a href="#cb11-57" aria-hidden="true" tabindex="-1"></a>  } <span class="cf">else</span> {</span>
+<span id="cb11-58"><a href="#cb11-58" aria-hidden="true" tabindex="-1"></a>    c1a<span class="ot">=</span>AllCo<span class="sc">$</span>co1[(season<span class="sc">*</span><span class="dv">15-14</span>)<span class="sc">:</span>(season<span class="sc">*</span><span class="dv">15</span>)]</span>
+<span id="cb11-59"><a href="#cb11-59" aria-hidden="true" tabindex="-1"></a>    c2a<span class="ot">=</span>AllCo<span class="sc">$</span>co2[(season<span class="sc">*</span><span class="dv">15-14</span>)<span class="sc">:</span>(season<span class="sc">*</span><span class="dv">15</span>)]</span>
+<span id="cb11-60"><a href="#cb11-60" aria-hidden="true" tabindex="-1"></a>    c1b<span class="ot">=</span>c1a[(density<span class="sc">*</span><span class="dv">5-4</span>)<span class="sc">:</span>(density<span class="sc">*</span><span class="dv">5</span>)]</span>
+<span id="cb11-61"><a href="#cb11-61" aria-hidden="true" tabindex="-1"></a>    c2b<span class="ot">=</span>c2a[(density<span class="sc">*</span><span class="dv">5-4</span>)<span class="sc">:</span>(density<span class="sc">*</span><span class="dv">5</span>)]</span>
+<span id="cb11-62"><a href="#cb11-62" aria-hidden="true" tabindex="-1"></a>    c1c<span class="ot">=</span>c1b[stand]</span>
+<span id="cb11-63"><a href="#cb11-63" aria-hidden="true" tabindex="-1"></a>    c2c<span class="ot">=</span>c2b[stand]</span>
+<span id="cb11-64"><a href="#cb11-64" aria-hidden="true" tabindex="-1"></a>    <span class="fu">return</span>(<span class="fu">ex.mod</span>(c1c, c2c, co3, ffmc, dmc))</span>
+<span id="cb11-65"><a href="#cb11-65" aria-hidden="true" tabindex="-1"></a>  }</span>
+<span id="cb11-66"><a href="#cb11-66" aria-hidden="true" tabindex="-1"></a>}</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+</div>
+<section id="runtime-log" class="level6">
+<h6 class="anchored" data-anchor-id="runtime-log">Runtime log</h6>
+<div class="cell">
+<div class="sourceCode cell-code" id="cb12"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a>devtools<span class="sc">::</span><span class="fu">session_info</span>()</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+</div>
+<pre><code>─ Session info ──────────────────────────────────────────────────
+ setting  value
+ version  R version 4.3.0 (2023-04-21)
+ os       macOS 15.6.1
+ system   aarch64, darwin20
+ ui       RStudio
+ language (EN)
+ collate  en_US.UTF-8
+ ctype    en_US.UTF-8
+ tz       America/Vancouver
+ date     2025-09-01
+ rstudio  2024.12.1+563 Kousa Dogwood (desktop)
+ pandoc   3.6.1 @ /usr/local/bin/ (via rmarkdown)
+ quarto   1.7.33 @ /usr/local/bin/quarto
+
+─ Packages ──────────────────────────────────────────────────────
+ ! package           * version   date (UTC) lib source
+ P abind               1.4-8     2024-09-12 [?] CRAN (R 4.3.3)
+ P backports           1.5.0     2024-05-23 [?] CRAN (R 4.3.3)
+ P base64enc           0.1-3     2015-07-28 [?] CRAN (R 4.3.3)
+ P bibtex            * 0.5.1     2023-01-26 [?] CRAN (R 4.3.3)
+ P brew                1.0-10    2023-12-16 [?] CRAN (R 4.3.3)
+ P bslib               0.9.0     2025-01-30 [?] CRAN (R 4.3.3)
+ P cachem              1.1.0     2024-05-16 [?] CRAN (R 4.3.3)
+ P cartogram           0.3.0     2023-05-26 [?] CRAN (R 4.3.0)
+ P cffdrs            * 1.9.2     2025-08-22 [?] CRAN (R 4.3.0)
+ P chromote          * 0.5.1     2025-04-24 [?] CRAN (R 4.3.3)
+ P class               7.3-23    2025-01-01 [?] CRAN (R 4.3.3)
+ P classInt            0.4-11    2025-01-08 [?] CRAN (R 4.3.3)
+ P cli                 3.6.5     2025-04-23 [?] CRAN (R 4.3.3)
+ P codetools           0.2-20    2024-03-31 [?] CRAN (R 4.3.1)
+ P colorspace          2.1-1     2024-07-26 [?] CRAN (R 4.3.3)
+ P cols4all          * 0.9       2025-08-28 [?] CRAN (R 4.3.0)
+ P coro                1.1.0     2024-11-05 [?] CRAN (R 4.3.3)
+ P crosstalk           1.2.2     2025-08-26 [?] CRAN (R 4.3.0)
+ P curl              * 7.0.0     2025-08-19 [?] CRAN (R 4.3.0)
+ P data.table          1.17.8    2025-07-10 [?] CRAN (R 4.3.3)
+ P DBI                 1.2.3     2024-06-02 [?] CRAN (R 4.3.3)
+ P deldir              2.0-4     2024-02-28 [?] CRAN (R 4.3.3)
+ P devtools          * 2.4.5     2022-10-11 [?] CRAN (R 4.3.0)
+ P dichromat           2.0-0.1   2022-05-02 [?] CRAN (R 4.3.3)
+ P digest              0.6.37    2024-08-19 [?] CRAN (R 4.3.3)
+ P doParallel          1.0.17    2022-02-07 [?] CRAN (R 4.3.3)
+ P dplyr             * 1.1.4     2023-11-17 [?] CRAN (R 4.3.1)
+ P e1071               1.7-16    2024-09-16 [?] CRAN (R 4.3.3)
+ P elevatr           * 0.99.0    2023-09-12 [?] CRAN (R 4.3.0)
+ P ellipsis            0.3.2     2021-04-29 [?] CRAN (R 4.3.3)
+ P ellmer            * 0.3.1     2025-08-24 [?] CRAN (R 4.3.0)
+ P evaluate            1.0.5     2025-08-27 [?] CRAN (R 4.3.0)
+ P farver              2.1.2     2024-05-13 [?] CRAN (R 4.3.3)
+ P fastmap             1.2.0     2024-05-15 [?] CRAN (R 4.3.3)
+ P FNN                 1.1.4.1   2024-09-22 [?] CRAN (R 4.3.3)
+ P foreach             1.5.2     2022-02-02 [?] CRAN (R 4.3.3)
+ P fs                  1.6.6     2025-04-12 [?] CRAN (R 4.3.3)
+ P generics            0.1.4     2025-05-09 [?] CRAN (R 4.3.3)
+ P geonetwork        * 0.6.0     2025-07-23 [?] CRAN (R 4.3.0)
+ P ggplot2           * 3.5.2     2025-04-09 [?] CRAN (R 4.3.3)
+ P glue                1.8.0     2024-09-30 [?] CRAN (R 4.3.3)
+ P gstat             * 2.1-4     2025-07-10 [?] CRAN (R 4.3.3)
+ P gtable              0.3.6     2024-10-25 [?] CRAN (R 4.3.3)
+ P hexbin              1.28.5    2024-11-13 [?] CRAN (R 4.3.3)
+ P htmltools         * 0.5.8.1   2024-04-04 [?] CRAN (R 4.3.3)
+ P htmlwidgets         1.6.4     2023-12-06 [?] CRAN (R 4.3.1)
+ P httpuv              1.6.16    2025-04-16 [?] CRAN (R 4.3.3)
+ P httr2             * 1.2.1     2025-07-22 [?] CRAN (R 4.3.0)
+ P igraph              2.1.4     2025-01-23 [?] CRAN (R 4.3.3)
+ P interp              1.1-6     2024-01-26 [?] CRAN (R 4.3.3)
+ P intervals           0.15.5    2024-08-23 [?] CRAN (R 4.3.3)
+ P iterators           1.0.14    2022-02-05 [?] CRAN (R 4.3.3)
+ P janitor           * 2.2.1     2024-12-22 [?] CRAN (R 4.3.3)
+ P jpeg                0.1-11    2025-03-21 [?] CRAN (R 4.3.3)
+ P jquerylib           0.1.4     2021-04-26 [?] CRAN (R 4.3.3)
+ P jsonlite            2.0.0     2025-03-27 [?] CRAN (R 4.3.3)
+ P kableExtra        * 1.4.0     2024-01-24 [?] CRAN (R 4.3.1)
+ P KernSmooth          2.23-26   2025-01-01 [?] CRAN (R 4.3.3)
+ P knitr             * 1.50      2025-03-16 [?] CRAN (R 4.3.3)
+ P later               1.4.4     2025-08-27 [?] CRAN (R 4.3.0)
+ P lattice           * 0.22-7    2025-04-02 [?] CRAN (R 4.3.3)
+ P latticeExtra        0.6-30    2022-07-04 [?] CRAN (R 4.3.3)
+ P leafem              0.2.5     2025-08-28 [?] CRAN (R 4.3.0)
+ P leaflegend          1.2.1     2024-05-09 [?] CRAN (R 4.3.3)
+ P leaflet             2.2.2     2024-03-26 [?] CRAN (R 4.3.1)
+ P leaflet.providers   2.0.0     2023-10-17 [?] CRAN (R 4.3.3)
+ P leafpop             0.1.0     2021-05-22 [?] CRAN (R 4.3.0)
+ P leafsync            0.1.0     2019-03-05 [?] CRAN (R 4.3.0)
+ P lifecycle           1.0.4     2023-11-07 [?] CRAN (R 4.3.3)
+ P logger              0.4.0     2024-10-22 [?] CRAN (R 4.3.3)
+ P lubridate           1.9.4     2024-12-08 [?] CRAN (R 4.3.3)
+ P lutz              * 0.3.2     2023-10-17 [?] CRAN (R 4.3.3)
+ P lwgeom              0.2-14    2024-02-21 [?] CRAN (R 4.3.1)
+ P magrittr            2.0.3     2022-03-30 [?] CRAN (R 4.3.3)
+ P mapedit           * 0.7.0     2025-04-20 [?] CRAN (R 4.3.3)
+ P maptiles            0.10.0    2025-05-07 [?] CRAN (R 4.3.3)
+ P mapview             2.11.3    2025-08-28 [?] CRAN (R 4.3.0)
+ P memoise             2.0.1     2021-11-26 [?] CRAN (R 4.3.3)
+ P mime                0.13      2025-03-17 [?] CRAN (R 4.3.3)
+ P miniUI              0.1.2     2025-04-17 [?] CRAN (R 4.3.3)
+ P ncdf4             * 1.24      2025-03-25 [?] CRAN (R 4.3.3)
+ P OpenStreetMap     * 0.4.0     2023-10-12 [?] CRAN (R 4.3.1)
+ P openxlsx          * 4.2.8     2025-01-25 [?] CRAN (R 4.3.3)
+ P osmdata           * 0.3.0     2025-08-23 [?] CRAN (R 4.3.0)
+ P packcircles         0.3.7     2024-11-21 [?] CRAN (R 4.3.3)
+ P pacman              0.5.1     2019-03-11 [?] CRAN (R 4.3.3)
+   pandoc            * 0.2.0     2023-08-24 [1] CRAN (R 4.3.3)
+ P pandocfilters     * 0.1-6     2022-08-11 [?] CRAN (R 4.3.3)
+ P pillar              1.11.0    2025-07-04 [?] CRAN (R 4.3.3)
+ P pkgbuild            1.4.8     2025-05-26 [?] CRAN (R 4.3.3)
+ P pkgconfig           2.0.3     2019-09-22 [?] CRAN (R 4.3.3)
+ P pkgload             1.4.0     2024-06-28 [?] CRAN (R 4.3.3)
+ P plyr                1.8.9     2023-10-02 [?] CRAN (R 4.3.3)
+ P png                 0.1-8     2022-11-29 [?] CRAN (R 4.3.3)
+ P processx            3.8.6     2025-02-21 [?] CRAN (R 4.3.3)
+ P profvis             0.4.0     2024-09-20 [?] CRAN (R 4.3.3)
+ P progressr           0.15.1    2024-11-22 [?] CRAN (R 4.3.3)
+ P PROJ              * 0.6.0     2025-04-03 [?] CRAN (R 4.3.3)
+ P proj4               1.0-15    2025-03-21 [?] CRAN (R 4.3.3)
+ P promises            1.3.3     2025-05-29 [?] CRAN (R 4.3.3)
+ P proxy               0.4-27    2022-06-09 [?] CRAN (R 4.3.3)
+ P ps                  1.9.1     2025-04-12 [?] CRAN (R 4.3.3)
+ P purrr               1.1.0     2025-07-10 [?] CRAN (R 4.3.0)
+ P R6                  2.6.1     2025-02-15 [?] CRAN (R 4.3.3)
+ P rappdirs            0.3.3     2021-01-31 [?] CRAN (R 4.3.3)
+ P raster            * 3.6-32    2025-03-28 [?] CRAN (R 4.3.3)
+ P rasterVis         * 0.51.6    2023-11-01 [?] CRAN (R 4.3.3)
+ P RColorBrewer        1.1-3     2022-04-03 [?] CRAN (R 4.3.3)
+ P Rcpp                1.1.0     2025-07-02 [?] CRAN (R 4.3.3)
+ P remotes             2.5.0     2024-03-17 [?] CRAN (R 4.3.3)
+   renv              * 1.1.5     2025-07-24 [1] CRAN (R 4.3.0)
+ P reproj            * 0.7.0     2024-06-11 [?] CRAN (R 4.3.3)
+ P rJava               1.0-11    2024-01-26 [?] CRAN (R 4.3.3)
+ P rlang               1.1.6     2025-04-11 [?] CRAN (R 4.3.3)
+ P rmapshaper        * 0.5.0     2023-04-11 [?] CRAN (R 4.3.0)
+ P rmarkdown         * 2.29      2024-11-04 [?] CRAN (R 4.3.3)
+ P rstudioapi          0.17.1    2024-10-22 [?] CRAN (R 4.3.3)
+ P s2                  1.1.9     2025-05-23 [?] CRAN (R 4.3.3)
+ P S7                  0.2.0     2024-11-07 [?] CRAN (R 4.3.3)
+ P sass                0.4.10    2025-04-11 [?] CRAN (R 4.3.3)
+ P satellite           1.0.6     2025-08-21 [?] CRAN (R 4.3.0)
+ P scales              1.4.0     2025-04-24 [?] CRAN (R 4.3.3)
+ P sessioninfo         1.2.3     2025-02-05 [?] CRAN (R 4.3.3)
+ P sf                * 1.0-22    2025-08-25 [?] Github (r-spatial/sf@3660edf)
+ P shiny               1.11.1    2025-07-03 [?] CRAN (R 4.3.3)
+ P shinyWidgets        0.9.0     2025-02-21 [?] CRAN (R 4.3.3)
+ P snakecase           0.11.1    2023-08-27 [?] CRAN (R 4.3.0)
+ P sp                * 2.2-0     2025-02-01 [?] CRAN (R 4.3.3)
+ P spacesXYZ           1.6-0     2025-06-06 [?] CRAN (R 4.3.3)
+ P spacetime           1.3-3     2025-02-13 [?] CRAN (R 4.3.3)
+ P stars               0.6-8     2025-02-01 [?] CRAN (R 4.3.3)
+ P stringi             1.8.7     2025-03-27 [?] CRAN (R 4.3.3)
+ P stringr             1.5.1     2023-11-14 [?] CRAN (R 4.3.1)
+ P svglite             2.2.1     2025-05-12 [?] CRAN (R 4.3.3)
+ P systemfonts         1.2.3     2025-04-30 [?] CRAN (R 4.3.3)
+ P terra             * 1.8-60    2025-07-21 [?] CRAN (R 4.3.0)
+ P textshaping         1.0.1     2025-05-01 [?] CRAN (R 4.3.3)
+ P tibble              3.3.0     2025-06-08 [?] CRAN (R 4.3.3)
+ P tidyselect          1.2.1     2024-03-11 [?] CRAN (R 4.3.1)
+ P timechange          0.3.0     2024-01-18 [?] CRAN (R 4.3.3)
+ P tinytex           * 0.57      2025-04-15 [?] CRAN (R 4.3.3)
+   tmap              * 4.1       2025-05-12 [1] CRAN (R 4.3.3)
+   tmap.cartogram    * 0.2       2025-05-14 [1] CRAN (R 4.3.3)
+   tmap.glyphs       * 0.1       2025-05-30 [1] CRAN (R 4.3.3)
+   tmap.networks     * 0.1       2025-05-30 [1] CRAN (R 4.3.3)
+ P tmaptools         * 3.2       2025-01-13 [?] CRAN (R 4.3.3)
+ P units               0.8-7     2025-03-11 [?] CRAN (R 4.3.3)
+ P urlchecker          1.0.1     2021-11-30 [?] CRAN (R 4.3.3)
+ P useful            * 1.2.6.1   2023-10-24 [?] CRAN (R 4.3.1)
+ P usethis           * 3.2.0     2025-08-28 [?] CRAN (R 4.3.0)
+ P uuid                1.2-1     2024-07-29 [?] CRAN (R 4.3.3)
+ P V8                  6.0.6     2025-08-18 [?] CRAN (R 4.3.0)
+ P vctrs               0.6.5     2023-12-01 [?] CRAN (R 4.3.3)
+ P viridisLite         0.4.2     2023-05-02 [?] CRAN (R 4.3.3)
+ P weathercan        * 0.7.5     2025-08-26 [?] https://ropensci.r-universe.dev (R 4.3.0)
+ P websocket           1.4.4     2025-04-10 [?] CRAN (R 4.3.3)
+ P withr               3.0.2     2024-10-28 [?] CRAN (R 4.3.3)
+ P wk                  0.9.4     2024-10-11 [?] CRAN (R 4.3.3)
+ P xfun                0.53      2025-08-19 [?] CRAN (R 4.3.0)
+ P XML                 3.99-0.18 2025-01-01 [?] CRAN (R 4.3.3)
+ P xml2                1.4.0     2025-08-20 [?] CRAN (R 4.3.0)
+ P xtable              1.8-4     2019-04-21 [?] CRAN (R 4.3.3)
+ P xts                 0.14.1    2024-10-15 [?] CRAN (R 4.3.3)
+ P yaml                2.3.10    2024-07-26 [?] CRAN (R 4.3.3)
+ P zip                 2.3.3     2025-05-13 [?] CRAN (R 4.3.3)
+ P zoo                 1.8-14    2025-04-10 [?] CRAN (R 4.3.3)
+
+ [1] /Users/seamus/repos/forest-fire-risk-cffdrs/renv/library/R-4.3/aarch64-apple-darwin20
+ [2] /Users/seamus/Library/Caches/org.R-project.R/R/renv/sandbox/R-4.3/aarch64-apple-darwin20/ac5c2659
+
+ * ── Packages attached to the search path.
+ P ── Loaded and on-disk path mismatch.
+
+─────────────────────────────────────────────────────────────────</code></pre>
+
+
+
+</section>
+</section>
+</section>
+
+
+<div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" role="doc-bibliography" id="quarto-bibliography"><h2 class="anchored quarto-appendix-heading">References</h2><div id="refs" class="references csl-bib-body hanging-indent" data-entry-spacing="0" role="list">
+<div id="ref-boucher" class="csl-entry" role="listitem">
+Boucher, J, C Hanes, N Jurko, D Perrais, S Taylor, D Thompson, and M Wottom. n.d. <span>“The Vision for the Next Generation of the Canadian Forest Fire Danger Rating System.”</span>
+</div>
+<div id="ref-elevatr" class="csl-entry" role="listitem">
+Hollister, Jeffrey, Tarak Shah, Jakub Nowosad, Alec L. Robitaille, Marcus W. Beck, and Mike Johnson. 2023. <span>“Elevatr: Access Elevation Data from Various APIs.”</span> <a href="https://doi.org/10.5281/zenodo.8335450">https://doi.org/10.5281/zenodo.8335450</a>.
+</div>
+<div id="ref-perrakis2014" class="csl-entry" role="listitem">
+Perrakis, Daniel D. B., Rick A. Lanoville, Stephen W. Taylor, and Dana Hicks. 2014. <span>“Modeling Wildfire Spread in Mountain Pine Beetle-Affected Forest Stands, British Columbia, Canada.”</span> <em>Fire Ecology</em> 10 (2): 10–35. <a href="https://doi.org/10.4996/fireecology.1002010">https://doi.org/10.4996/fireecology.1002010</a>.
+</div>
+<div id="ref-perrakis2023improved" class="csl-entry" role="listitem">
+Perrakis, Daniel DB, Miguel G Cruz, Martin E Alexander, Chelene C Hanes, Dan K Thompson, Stephen W Taylor, and Brian J Stocks. 2023. <span>“Improved Logistic Models of Crown Fire Probability in Canadian Conifer Forests.”</span> <em>International Journal of Wildland Fire</em> 32 (10): 14551473.
+</div>
+<div id="ref-perrakis2018british" class="csl-entry" role="listitem">
+Perrakis, Daniel DB, George Eade, and Dana Hicks. 2018. <span>“British Columbia Wildfire Fuel Typing and Fuel Type Layer Description.”</span>
+</div>
+<div id="ref-wotton2007stand" class="csl-entry" role="listitem">
+Wotton, B Mike, and Jennifer L Beverly. 2007. <span>“Stand-Specific Litter Moisture Content Calibrations for the Canadian Fine Fuel Moisture Code.”</span> <em>International Journal of Wildland Fire</em> 16 (4): 463472.
+</div>
+</div></section><section id="footnotes" class="footnotes footnotes-end-of-document" role="doc-endnotes"><h2 class="anchored quarto-appendix-heading">Footnotes</h2>
+
+<ol>
+<li id="fn1"><p>Additional fuel typing layers available in VRI datasets that are yet under-explored/lacking research: SHRB_HT, SHRB_CC, HERB_TYPE, HERB_COVER, HERB_PCT, NON_VEG_1, N_LOG_DATE, DEAD_PCT, HRVSTDT, SITE_INDEX, PROJ_HT_1, #SPEC_AGE_1, DEAD_PCT, STEM_HA_CD, DEAD_STEMS, NVEG_COV_1)<a href="#fnref1" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+</ol>
+</section></div></main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+        const codeEl = trigger.previousElementSibling.cloneNode(true);
+        for (const childEl of codeEl.children) {
+          if (isCodeAnnotation(childEl)) {
+            childEl.remove();
+          }
+        }
+        return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/935532dd-03e2-438b-a068-5430dce508f4\.netlify\.app\/");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>
