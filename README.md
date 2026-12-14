@@ -5,8 +5,8 @@
 
 SEE LATEST RESULTS HERE (2025-09): 
 
--  https://seamusrobertmurphy.quarto.pub/cffdrs/
--  https://github.com/seamusrobertmurphy/Wildfire-Fuel-Mapping-CFFDRS-2.0/blob/main/01_Wildfire-Fuel-Mapping-CFFDRS-2.0_prototype.pdf)
+-  https://seamusrobertmurphy.github.io/wildfire-fuel-mapping-CFFDRS-2.0/
+-  https://github.com/seamusrobertmurphy/Wildfire-Fuel-Mapping-CFFDRS-2.0/blob/main/01_Wildfire-Fuel-Mapping-CFFDRS-2.0_prototype.pdf
 
 
 <div id="refs" class="references csl-bib-body hanging-indent">
